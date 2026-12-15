@@ -1,0 +1,117 @@
+[
+  {
+    "id": "bangkok",
+    "project": [
+      "大会",
+      "Conference"
+    ],
+    "edition": [
+      "第八届 · 曼谷",
+      "8th · Bangkok"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "会展部",
+      "Conference & Exhibition"
+    ],
+    "title": [
+      "曼谷大会 · 横幅排版",
+      "Bangkok conference banner"
+    ]
+  },
+  {
+    "id": "dubai",
+    "project": [
+      "大会",
+      "Conference"
+    ],
+    "edition": [
+      "第十二届 · 迪拜",
+      "12th · Dubai"
+    ],
+    "platform": [
+      "社交媒体",
+      "Social media"
+    ],
+    "department": [
+      "市场部",
+      "Marketing"
+    ],
+    "title": [
+      "迪拜大会 · 方图排版",
+      "Dubai conference square"
+    ]
+  },
+  {
+    "id": "network",
+    "project": [
+      "物流业务",
+      "Logistics"
+    ],
+    "edition": [
+      "通用",
+      "General"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "品牌部",
+      "Brand"
+    ],
+    "title": [
+      "物流网络 · 横幅排版",
+      "Logistics network banner"
+    ]
+  },
+  {
+    "id": "partners",
+    "project": [
+      "物流业务",
+      "Logistics"
+    ],
+    "edition": [
+      "通用",
+      "General"
+    ],
+    "platform": [
+      "社交媒体",
+      "Social media"
+    ],
+    "department": [
+      "业务部",
+      "Business"
+    ],
+    "title": [
+      "伙伴交流 · 方图排版",
+      "Partner exchange square"
+    ]
+  },
+  {
+    "id": "tour",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "通用",
+      "General"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "市场部",
+      "Marketing"
+    ],
+    "title": [
+      "全球行 · 城市站封面",
+      "Global Tour city cover"
+    ]
+  }
+]
