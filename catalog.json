@@ -1931,7 +1931,7 @@
     ],
     "pages": [
       {
-        "file": "GLA-202612-schedule-Oman.png",
+        "file": "GLA-202612-schedule-EN-a3284236ed.png",
         "width": 1480,
         "height": 2048
       }
@@ -1941,7 +1941,43 @@
       "Monthly schedule"
     ],
     "keywords": "",
-    "thumbnail": "schedule-202612-oman-thumb.webp"
+    "thumbnail": "GLA-202612-schedule-EN-a3284236ed-thumb.webp"
+  },
+  {
+    "id": "schedule-202612-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12 · 线上会议排期",
+      "2026-12 · Online meeting schedule"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "12月线上会议排期 · 中文",
+      "December online meeting schedule · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "GLA-202612-schedule-ZH-b94a7098a6.png",
+        "width": 1480,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "月度排期",
+      "Monthly schedule"
+    ],
+    "keywords": "",
+    "thumbnail": "GLA-202612-schedule-ZH-b94a7098a6-thumb.webp"
   },
   {
     "id": "meeting-20261216-en",
