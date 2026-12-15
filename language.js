@@ -6,7 +6,7 @@ document.documentElement.lang = english ? 'en' : 'zh-CN';
 const uiEnglish = {
   "项目定稿": "Final artwork",
   "品牌中心": "Brand Center",
-  "GLA 全球品牌中心": "GLA Global Brand Center",
+  "GLA全球品牌中心": "GLA Global Brand Center",
   "品牌概览": "Overview",
   "视觉规范": "Identity guidelines",
   "视觉应用": "Brand in use",
@@ -71,7 +71,7 @@ const uiEnglish = {
   "行动提示": "Call to action",
   "导出 PNG ↓": "Export PNG ↓",
   "共筑一个更加美好的物流世界": "Connecting the global logistics community",
-  "GLA 全球物流联盟网": "GLA Global Logistics Alliance",
+  "GLA全球物流联盟网": "GLA Global Logistics Alliance",
   "字体预览": "Type preview",
   "建议使用鸿蒙 Sans SC。此处优先使用设备已安装的字体。": "HarmonyOS Sans SC is recommended. This preview uses fonts installed on your device.",
   "选择模板并编辑文字，预览与 PNG 导出均在浏览器中完成。": "Choose a template and edit the copy. Preview and PNG export run in your browser.",
@@ -109,3 +109,13 @@ const languageSwitch = document.querySelector('[data-language]');
 languageURL.searchParams.set('lang',english ? 'zh' : 'en');
 languageSwitch.href=languageURL.href;
 languageSwitch.textContent=english ? '中文' : 'English';
+const projectNames = [
+  ['GLA全球行','GLA Global Tour'],
+  ['GLA全球物流企业大会','GLA Global Logistics Conference'],
+  ['GLA线上会议','GLA Online Meetings'],
+  ['GLA官网','GLA Official Website'],
+  ['GLA内部培训','GLA Internal Training']
+];
+function normalizeSearch(text) {
+  return text.toLowerCase().replace(/gla\s+(?=[\u3400-\u9fff])/g,'gla').replace(/([\u3400-\u9fff])\s+gla/g,'$1gla').trim();
+}

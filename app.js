@@ -119,11 +119,11 @@ el('export').onclick=async()=>{
 };
 
 async function showArtwork() {
-  const response = await fetch('catalog.json?v=archive2');
+  const response = await fetch('catalog.json?v=archive3');
   if (!response.ok) throw new Error('Catalog unavailable');
   const works = await response.json();
   const index = english ? 1 : 0;
-  const projects = new Set(works.map(row => row.project[1])).size;
+  const projects = projectNames.length;
   el('workCount').textContent = english ? `${projects} projects · ${works.length} works ↗` : `${projects} 个项目 · ${works.length} 件定稿 ↗`;
   function linkWork(anchor, work, lazy) {
     anchor.href = 'library.html?' + new URLSearchParams({lang:english?'en':'zh',work:work.id});
@@ -136,7 +136,7 @@ async function showArtwork() {
     anchor.append(image,caption);
   }
   linkWork(el('heroWork'),works.find(row=>row.id==='tour-19'),false);
-  for (const id of ['conference-2','muscat-6','oman-webinar']) {
+  for (const id of ['conference-2','official-about-us','oman-webinar']) {
     const anchor = document.createElement('a');
     linkWork(anchor,works.find(row=>row.id===id),true);
     el('featured').append(anchor);

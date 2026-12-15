@@ -9,7 +9,7 @@ let project = params.get('project') || '';
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive2');
+  const response = await fetch('catalog.json?v=archive3');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.map(row => [row[key][1], row[key]])).values()];
@@ -26,14 +26,14 @@ async function startLibrary() {
     select.value = params.get(key) || '';
     select.onchange = () => { work=''; render(); };
   }
-  for (const pair of [['全部项目',''], ...choices('project')]) {
+  for (const pair of [['全部项目',''], ...projectNames]) {
     const button = add('button', pair[1] ? label(pair) : t('全部项目'), get('projects'));
     if (!pair[1] && english) button.textContent='All projects';
     button.dataset.project = pair[1];
     button.onclick = () => { project = pair[1]; work=''; render(); };
   }
   function render() {
-    const query = get('query').value.trim().toLowerCase();
+    const query = normalizeSearch(get('query').value);
     const url = new URL(location.href);
     const update = (k,v) => v ? url.searchParams.set(k,v) : url.searchParams.delete(k);
     update('work',work);
@@ -47,12 +47,21 @@ async function startLibrary() {
     const matches = records.filter(row => (!work || row.id===work) && (!project || row.project[1]===project)
       && Object.entries(fields).every(([key,id]) => !get(id).value || get(id).value===row[key][1])
       && query.split(/\s+/).every(word=>[...keys,'title'].flatMap(key=>row[key]).join(' ').toLowerCase().includes(word)));
-    const projectCount = new Set(matches.map(row=>row.project[1])).size;
+    const populated = new Set(matches.map(row=>row.project[1]));
+    const emptyProjects = projectNames.filter(pair =>
+      (!project || project===pair[1]) && !work &&
+      !records.some(row=>row.project[1]===pair[1]) &&
+      Object.values(fields).every(id=>!get(id).value) &&
+      query.split(/\s+/).every(word=>normalizeSearch(pair.join(' ')).includes(word)));
+    const projectCount = populated.size + emptyProjects.length;
     get('summary').textContent = english ? projectCount+(projectCount===1?' project · ':' projects · ')+matches.length+(matches.length===1?' work':' works') : projectCount+' 个项目 · '+matches.length+' 件定稿';
     const results = get('results');
     results.className = 'entries';
     results.replaceChildren();
-    if (!matches.length) add('p',english?'Try another search term or clear the filters.':'请调整关键词或清空筛选。',results);
+    for (const pair of emptyProjects) {
+      if (project || query) add('p',label(pair)+(english?' · No final artwork is available for public display.':' · 暂无可公开展示的定稿。'),results);
+    }
+    if (!matches.length && !emptyProjects.length) add('p',english?'Try another search term or clear the filters.':'请调整关键词或清空筛选。',results);
     for (const row of matches) {
       const card = add('article','',results);
       card.className = 'entry';
@@ -70,6 +79,10 @@ async function startLibrary() {
       const permalink = add('a',label(row.title),heading);
       permalink.href = 'library.html?'+new URLSearchParams({lang:english?'en':'zh',work:row.id});
       add('p',[label(row.platform),(english?'Department · ':'部门 · ')+label(row.department)].join(' / '),box);
+      if (row.source) {
+        const source = add('a',english?'View official page ↗':'查看官网原页 ↗',box);
+        source.href = row.source;
+      }
       for (const [index,page] of row.pages.entries()) {
         const actions = add('div','',box);
         actions.className = 'actions';
