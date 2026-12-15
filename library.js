@@ -37,7 +37,7 @@ let project = matchLabel(projectNames,params.get('project') || '') || params.get
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive12');
+  const response = await fetch('catalog.json?v=archive13');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
