@@ -1,35 +1,5 @@
 [
   {
-    "id": "tour-1",
-    "project": [
-      "GLA 全球行",
-      "GLA Global Tour"
-    ],
-    "edition": [
-      "2027 年度日程",
-      "2027 schedule"
-    ],
-    "platform": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "英文宽屏日程",
-      "English landscape schedule"
-    ],
-    "pages": [
-      {
-        "file": "tour-1.webp",
-        "width": 1920,
-        "height": 1080
-      }
-    ]
-  },
-  {
     "id": "tour-2",
     "project": [
       "GLA 全球行",
@@ -56,36 +26,6 @@
         "file": "tour-2.webp",
         "width": 896,
         "height": 2048
-      }
-    ]
-  },
-  {
-    "id": "tour-3",
-    "project": [
-      "GLA 全球行",
-      "GLA Global Tour"
-    ],
-    "edition": [
-      "2027 年度日程",
-      "2027 schedule"
-    ],
-    "platform": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "中文宽屏日程",
-      "Chinese landscape schedule"
-    ],
-    "pages": [
-      {
-        "file": "tour-3.webp",
-        "width": 1920,
-        "height": 1080
       }
     ]
   },

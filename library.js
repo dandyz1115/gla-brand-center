@@ -9,7 +9,7 @@ let project = params.get('project') || '';
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive1');
+  const response = await fetch('catalog.json?v=archive2');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.map(row => [row[key][1], row[key]])).values()];

@@ -119,7 +119,7 @@ el('export').onclick=async()=>{
 };
 
 async function showArtwork() {
-  const response = await fetch('catalog.json?v=archive1');
+  const response = await fetch('catalog.json?v=archive2');
   if (!response.ok) throw new Error('Catalog unavailable');
   const works = await response.json();
   const index = english ? 1 : 0;
