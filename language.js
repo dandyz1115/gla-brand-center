@@ -22,6 +22,7 @@ const uiEnglish = {
   "城市、英文别名或物料名称": "City, event or asset name",
   "平台 / 载体": "Platform / format",
   "部门": "Department",
+  "物料类型": "Artwork type",
   "清空筛选": "Clear filters",
   "返回品牌中心": "Back to Brand Center",
   "返回项目选择 ↑": "Back to projects ↑",

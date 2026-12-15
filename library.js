@@ -1,6 +1,6 @@
 'use strict';
-const keys = ['project','edition','platform','department'];
-const fields = {edition:'event', platform:'channel', department:'department'};
+const keys = ['project','edition','platform','department','kind'];
+const fields = {edition:'event', platform:'channel', department:'department',kind:'kind'};
 const params = new URLSearchParams(location.search);
 const get = id => document.getElementById(id);
 const label = pair => pair[english ? 1 : 0];
@@ -9,10 +9,10 @@ let project = params.get('project') || '';
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive3');
+  const response = await fetch('catalog.json?v=archive4');
   if (!response.ok) throw Error();
   const records = await response.json();
-  const choices = key => [...new Map(records.map(row => [row[key][1], row[key]])).values()];
+  const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
   const add = (tag, value, parent) => {
     const node = document.createElement(tag);
     node.textContent = value;
@@ -45,8 +45,8 @@ async function startLibrary() {
     document.querySelector('[data-language]').href=url;
     get('projects').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.project===project)));
     const matches = records.filter(row => (!work || row.id===work) && (!project || row.project[1]===project)
-      && Object.entries(fields).every(([key,id]) => !get(id).value || get(id).value===row[key][1])
-      && query.split(/\s+/).every(word=>[...keys,'title'].flatMap(key=>row[key]).join(' ').toLowerCase().includes(word)));
+      && Object.entries(fields).every(([key,id]) => !get(id).value || get(id).value===row[key]?.[1])
+      && query.split(/\s+/).every(word=>normalizeSearch([...keys,'title','keywords'].flatMap(key=>row[key] || []).join(' ')).includes(word)));
     const populated = new Set(matches.map(row=>row.project[1]));
     const emptyProjects = projectNames.filter(pair =>
       (!project || project===pair[1]) && !work &&
@@ -78,9 +78,9 @@ async function startLibrary() {
       const heading = add('h3','',box);
       const permalink = add('a',label(row.title),heading);
       permalink.href = 'library.html?'+new URLSearchParams({lang:english?'en':'zh',work:row.id});
-      add('p',[label(row.platform),(english?'Department · ':'部门 · ')+label(row.department)].join(' / '),box);
+      add('p',[...(row.kind?[label(row.kind)]:[]),label(row.platform),(english?'Department · ':'部门 · ')+label(row.department)].join(' / '),box);
       if (row.source) {
-        const source = add('a',english?'View official page ↗':'查看官网原页 ↗',box);
+        const source = add('a',english?'View published source ↗':'查看公开来源 ↗',box);
         source.href = row.source;
       }
       for (const [index,page] of row.pages.entries()) {

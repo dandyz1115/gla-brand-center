@@ -1077,6 +1077,10 @@
         "width": 2160,
         "height": 1215
       }
+    ],
+    "kind": [
+      "直播预告",
+      "Webinar announcement"
     ]
   },
   {
@@ -1992,5 +1996,1111 @@
       }
     ],
     "source": "https://www.glafamily.com/en/tools-and-services"
+  },
+  {
+    "id": "sharing-20220915-0",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "首场新会员分享会 · 主视觉",
+      "First new member sharing meeting · welcome poster"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-0.webp",
+        "width": 800,
+        "height": 450
+      }
+    ],
+    "kind": [
+      "活动主视觉",
+      "Event poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-1",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Grace Sun · 开场致辞",
+      "Grace Sun · opening address"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-1.webp",
+        "width": 800,
+        "height": 400
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-2",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Natalie Tang · 嘉宾介绍",
+      "Natalie Tang · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-2.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-3",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Carole Nicolas · 嘉宾介绍",
+      "Carole Nicolas · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-3.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-4",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Yohana Tarigan · 嘉宾介绍",
+      "Yohana Tarigan · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-4.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-5",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "James Mao · 嘉宾介绍",
+      "James Mao · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-5.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-6",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Urška Žižmond · 嘉宾介绍",
+      "Urška Žižmond · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-6.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-7",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Ross Wishart · 嘉宾介绍",
+      "Ross Wishart · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-7.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-8",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Harrison Kimiya · 嘉宾介绍",
+      "Harrison Kimiya · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-8.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-9",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Helen He · 嘉宾介绍",
+      "Helen He · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-9.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-10",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Awais Ali Akbar · 嘉宾介绍",
+      "Awais Ali Akbar · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-10.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-11",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Anand Jadhav · 嘉宾介绍",
+      "Anand Jadhav · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-11.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-12",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Alex Velásquez · 嘉宾介绍",
+      "Alex Velásquez · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-12.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-13",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Shankarraman KS · 嘉宾介绍",
+      "Shankarraman KS · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-13.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-14",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Sabil Jihan · 嘉宾介绍",
+      "Sabil Jihan · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-14.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-15",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Shireen Hassan · 嘉宾介绍",
+      "Shireen Hassan · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-15.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-16",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Jill · 嘉宾介绍",
+      "Jill · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-16.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-17",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Chairul Rachman · 嘉宾介绍",
+      "Chairul Rachman · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-17.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20220915-18",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-09-15 · 首场新会员分享会",
+      "2022-09-15 · First new member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "Jasper · 嘉宾介绍",
+      "Jasper · guest introduction"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20220915-18.webp",
+        "width": 800,
+        "height": 300
+      }
+    ],
+    "kind": [
+      "嘉宾海报",
+      "Speaker poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
+  },
+  {
+    "id": "sharing-20221130",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2022-11-30 · 新会员分享会",
+      "2022-11-30 · New member sharing meeting"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "11月新会员分享会 · 回顾封面",
+      "November new member sharing meeting · recap cover"
+    ],
+    "pages": [
+      {
+        "file": "sharing-20221130.webp",
+        "width": 3200,
+        "height": 1981
+      }
+    ],
+    "kind": [
+      "活动回顾",
+      "Event recap"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamily.com/en/news/1576/gla-november-new-member-sharing-meeting-was-successfully-concluded"
+  },
+  {
+    "id": "weekly-202609",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-09-16 / 2026-09-23 · 泰国大会周会",
+      "2026-09-16 / 2026-09-23 · Thailand conference weekly webinar"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "泰国大会每周线上研讨会",
+      "Thailand conference weekly webinar"
+    ],
+    "pages": [
+      {
+        "file": "weekly-202609.webp",
+        "width": 1080,
+        "height": 1080
+      }
+    ],
+    "kind": [
+      "周会海报",
+      "Weekly webinar poster"
+    ],
+    "keywords": "",
+    "source": "https://www.glafamilyevent.com/en/online-meeting"
+  },
+  {
+    "id": "schedule-202607",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-07 · 线上会议排期",
+      "2026-07 · Online meeting schedule"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "7月线上会议排期 · 英文",
+      "July online meeting schedule · English"
+    ],
+    "pages": [
+      {
+        "file": "schedule-202607.webp",
+        "width": 1620,
+        "height": 2243
+      }
+    ],
+    "kind": [
+      "月度排期",
+      "Monthly schedule"
+    ],
+    "keywords": "GLA Open Hour Meeting weekly bi-weekly monthly 日会 周会 双周会 月会"
+  },
+  {
+    "id": "schedule-202612",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12 · 线上会议排期",
+      "2026-12 · Online meeting schedule"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "12月线上会议排期 · 英文",
+      "December online meeting schedule · English"
+    ],
+    "pages": [
+      {
+        "file": "schedule-202612.webp",
+        "width": 1480,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "月度排期",
+      "Monthly schedule"
+    ],
+    "keywords": ""
+  },
+  {
+    "id": "monthly-20261125",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-11-25 · 11月月会",
+      "2026-11-25 · November monthly meeting"
+    ],
+    "platform": [
+      "社交媒体",
+      "Social media"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "11月线上月会 · 英文海报",
+      "November monthly online meeting · English poster"
+    ],
+    "pages": [
+      {
+        "file": "monthly-20261125.webp",
+        "width": 2160,
+        "height": 2160
+      }
+    ],
+    "kind": [
+      "月会海报",
+      "Monthly meeting poster"
+    ],
+    "keywords": ""
+  },
+  {
+    "id": "oman-20261209-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-09 · 阿曼物流",
+      "9 Dec 2026 · Oman logistics"
+    ],
+    "platform": [
+      "视频封面",
+      "Video cover"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "阿曼站中文直播封面",
+      "Live from Oman · Chinese cover"
+    ],
+    "pages": [
+      {
+        "file": "oman-20261209-zh.webp",
+        "width": 1080,
+        "height": 1440
+      }
+    ],
+    "kind": [
+      "直播封面",
+      "Livestream cover"
+    ],
+    "keywords": ""
+  },
+  {
+    "id": "meeting-20261216-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-16 · 货代的未来：AI与数字化转型",
+      "2026-12-16 · The Future of Freight Forwarding: AI & Digitalisation"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "货代的未来：AI与数字化转型 · 中文",
+      "The Future of Freight Forwarding: AI & Digitalisation · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261216-ZH.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 开放参与 Open to all"
+  },
+  {
+    "id": "meeting-20261216-en",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-16 · 货代的未来：AI与数字化转型",
+      "2026-12-16 · The Future of Freight Forwarding: AI & Digitalisation"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "货代的未来：AI与数字化转型 · 英文",
+      "The Future of Freight Forwarding: AI & Digitalisation · English"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261216-EN.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 开放参与 Open to all"
+  },
+  {
+    "id": "meeting-20261223-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就盛典",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "GLA年度会员成就盛典 · 中文",
+      "GLA Annual Members Achievement · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261223-ZH.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 注册会员 Registered members only"
+  },
+  {
+    "id": "meeting-20261223-en",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就盛典",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "GLA年度会员成就盛典 · 英文",
+      "GLA Annual Members Achievement · English"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261223-EN.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 注册会员 Registered members only"
+  },
+  {
+    "id": "meeting-20261229-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-29 · 2027全球商业展望",
+      "2026-12-29 · Global Business Outlook 2027"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "2027全球商业展望 · 中文",
+      "Global Business Outlook 2027 · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261229-ZH.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 注册会员 Registered members only"
+  },
+  {
+    "id": "meeting-20261229-en",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-29 · 2027全球商业展望",
+      "2026-12-29 · Global Business Outlook 2027"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "2027全球商业展望 · 英文",
+      "Global Business Outlook 2027 · English"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261229-EN.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 注册会员 Registered members only"
   }
 ]
