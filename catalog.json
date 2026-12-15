@@ -2894,41 +2894,6 @@
     "keywords": ""
   },
   {
-    "id": "meeting-20261216-zh",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-12-16 · 货代的未来：AI与数字化转型",
-      "2026-12-16 · The Future of Freight Forwarding: AI & Digitalisation"
-    ],
-    "platform": [
-      "Zoom直播",
-      "Zoom Live"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "货代的未来：AI与数字化转型 · 中文",
-      "The Future of Freight Forwarding: AI & Digitalisation · Chinese"
-    ],
-    "pages": [
-      {
-        "file": "GLA-20261216-ZH.jpg",
-        "width": 2048,
-        "height": 2048
-      }
-    ],
-    "kind": [
-      "专题海报",
-      "Session poster"
-    ],
-    "keywords": "16:30 GMT+8 开放参与 Open to all"
-  },
-  {
     "id": "meeting-20261216-en",
     "project": [
       "GLA线上会议",
@@ -2964,41 +2929,6 @@
     "keywords": "16:30 GMT+8 开放参与 Open to all"
   },
   {
-    "id": "meeting-20261223-zh",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-12-23 · GLA年度会员成就盛典",
-      "2026-12-23 · GLA Annual Members Achievement"
-    ],
-    "platform": [
-      "Zoom直播",
-      "Zoom Live"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "GLA年度会员成就盛典 · 中文",
-      "GLA Annual Members Achievement · Chinese"
-    ],
-    "pages": [
-      {
-        "file": "GLA-20261223-ZH.jpg",
-        "width": 2048,
-        "height": 2048
-      }
-    ],
-    "kind": [
-      "专题海报",
-      "Session poster"
-    ],
-    "keywords": "16:30 GMT+8 注册会员 Registered members only"
-  },
-  {
     "id": "meeting-20261223-en",
     "project": [
       "GLA线上会议",
@@ -3023,41 +2953,6 @@
     "pages": [
       {
         "file": "GLA-20261223-EN.jpg",
-        "width": 2048,
-        "height": 2048
-      }
-    ],
-    "kind": [
-      "专题海报",
-      "Session poster"
-    ],
-    "keywords": "16:30 GMT+8 注册会员 Registered members only"
-  },
-  {
-    "id": "meeting-20261229-zh",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-12-29 · 2027全球商业展望",
-      "2026-12-29 · Global Business Outlook 2027"
-    ],
-    "platform": [
-      "Zoom直播",
-      "Zoom Live"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "2027全球商业展望 · 中文",
-      "Global Business Outlook 2027 · Chinese"
-    ],
-    "pages": [
-      {
-        "file": "GLA-20261229-ZH.jpg",
         "width": 2048,
         "height": 2048
       }
