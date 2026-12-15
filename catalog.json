@@ -78,16 +78,18 @@
       "Unconfirmed"
     ],
     "title": [
-      "宁波站 · 中文参展海报",
-      "Ningbo · Chinese exhibition poster"
+      "宁波站 · 中文参展海报 · 1BT05",
+      "Ningbo · Chinese exhibition poster · 1BT05"
     ],
     "pages": [
       {
-        "file": "tour-5.webp",
+        "file": "booth-20.webp",
         "width": 3200,
         "height": 1800
       }
-    ]
+    ],
+    "thumbnail": "booth-20-thumb.webp",
+    "keywords": "1BT05 WIFFA 宁波 展位号 booth"
   },
   {
     "id": "tour-6",
@@ -108,16 +110,18 @@
       "Unconfirmed"
     ],
     "title": [
-      "宁波站 · 英文参展海报",
-      "Ningbo · English exhibition poster"
+      "宁波站 · 英文参展海报 · 1BT05",
+      "Ningbo · English exhibition poster · 1BT05"
     ],
     "pages": [
       {
-        "file": "tour-6.webp",
+        "file": "booth-19.webp",
         "width": 3200,
         "height": 1800
       }
-    ]
+    ],
+    "thumbnail": "booth-19-thumb.webp",
+    "keywords": "1BT05 WIFFA 宁波 展位号 booth"
   },
   {
     "id": "tour-7",
@@ -894,66 +898,6 @@
     "pages": [
       {
         "file": "booth-18.webp",
-        "width": 3200,
-        "height": 1800
-      }
-    ]
-  },
-  {
-    "id": "booth-19",
-    "project": [
-      "GLA全球行",
-      "GLA Global Tour"
-    ],
-    "edition": [
-      "宁波站 · 2026",
-      "Ningbo · 2026"
-    ],
-    "platform": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "宁波 · 展位号邀约（英文）",
-      "Ningbo · booth invitation (English)"
-    ],
-    "pages": [
-      {
-        "file": "booth-19.webp",
-        "width": 3200,
-        "height": 1800
-      }
-    ]
-  },
-  {
-    "id": "booth-20",
-    "project": [
-      "GLA全球行",
-      "GLA Global Tour"
-    ],
-    "edition": [
-      "宁波站 · 2026",
-      "Ningbo · 2026"
-    ],
-    "platform": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "宁波 · 展位号邀约（中文）",
-      "Ningbo · booth invitation (Chinese)"
-    ],
-    "pages": [
-      {
-        "file": "booth-20.webp",
         "width": 3200,
         "height": 1800
       }
@@ -2664,8 +2608,8 @@
       "Unconfirmed"
     ],
     "title": [
-      "Jasper · 嘉宾介绍",
-      "Jasper · guest introduction"
+      "Jasper Lee · 嘉宾介绍",
+      "Jasper Lee · guest introduction"
     ],
     "pages": [
       {
@@ -2926,7 +2870,8 @@
       "专题海报",
       "Session poster"
     ],
-    "keywords": "16:30 GMT+8 开放参与 Open to all"
+    "keywords": "16:30 GMT+8 开放参与 Open to all",
+    "pdf": "GLA-20261216-EN-43d41120.pdf"
   },
   {
     "id": "meeting-20261223-en",
@@ -2961,7 +2906,8 @@
       "专题海报",
       "Session poster"
     ],
-    "keywords": "16:30 GMT+8 注册会员 Registered members only"
+    "keywords": "16:30 GMT+8 注册会员 Registered members only",
+    "pdf": "GLA-20261223-EN-37c083f9.pdf"
   },
   {
     "id": "meeting-20261229-en",
@@ -2996,6 +2942,118 @@
       "专题海报",
       "Session poster"
     ],
-    "keywords": "16:30 GMT+8 注册会员 Registered members only"
+    "keywords": "16:30 GMT+8 注册会员 Registered members only",
+    "pdf": "GLA-20261229-EN-290438fc.pdf"
+  },
+  {
+    "id": "meeting-20261216-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-16 · 货代的未来：AI与数字化转型",
+      "2026-12-16 · The Future of Freight Forwarding: AI & Digitalisation"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "货代的未来：AI与数字化转型 · 中文",
+      "The Future of Freight Forwarding: AI & Digitalisation · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261216-ZH-7019d5d7.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 开放参与 Open to all",
+    "thumbnail": "meeting-20261216-zh-7019d5d7-thumb.webp",
+    "pdf": "GLA-20261216-ZH-54e3e241.pdf"
+  },
+  {
+    "id": "meeting-20261223-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就盛典",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "GLA年度会员成就盛典 · 中文",
+      "GLA Annual Members Achievement · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261223-ZH-73ad2f1e.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 注册会员 Registered members only",
+    "thumbnail": "meeting-20261223-zh-73ad2f1e-thumb.webp",
+    "pdf": "GLA-20261223-ZH-192adbc6.pdf"
+  },
+  {
+    "id": "meeting-20261229-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-29 · 2027全球商业展望",
+      "2026-12-29 · Global Business Outlook 2027"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "2027全球商业展望 · 中文",
+      "Global Business Outlook 2027 · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261229-ZH-3521870c.jpg",
+        "width": 2048,
+        "height": 2048
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 注册会员 Registered members only",
+    "thumbnail": "meeting-20261229-zh-3521870c-thumb.webp",
+    "pdf": "GLA-20261229-ZH-9edaa858.pdf"
   }
 ]

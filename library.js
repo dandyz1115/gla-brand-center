@@ -3,14 +3,19 @@ const keys = ['project','edition','platform','department','kind'];
 const fields = {edition:'event', platform:'channel', department:'department',kind:'kind'};
 const params = new URLSearchParams(location.search);
 const get = id => document.getElementById(id);
+function editionLabel(row) {
+  const event=label(row.edition);
+  return !english && row.project[1]==='GLA Global Logistics Conference' ? event.replace(/^(第.+届) · /,'$1'+row.project[0]+' · ') : event;
+}
 const label = pair => pair[english ? 1 : 0];
-let work = params.get('work') || '';
+const oldWorks={'booth-19':'tour-6','booth-20':'tour-5'};
+let work = oldWorks[params.get('work')] || params.get('work') || '';
 const matchLabel = (choices,value) => choices.find(pair=>pair.some(label=>normalizeSearch(label)===normalizeSearch(value)))?.[1];
 let project = matchLabel(projectNames,params.get('project') || '') || params.get('project') || '';
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive5');
+  const response = await fetch('catalog.json?v=archive6');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
@@ -47,7 +52,7 @@ async function startLibrary() {
     get('projects').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.project===project)));
     const matches = records.filter(row => (!work || row.id===work) && (!project || row.project[1]===project)
       && Object.entries(fields).every(([key,id]) => !get(id).value || get(id).value===row[key]?.[1])
-      && query.split(/\s+/).every(word=>normalizeSearch([...keys,'title','keywords'].flatMap(key=>row[key] || []).join(' ')).includes(word)));
+      && query.split(/\s+/).every(word=>normalizeSearch([...keys,'title','keywords'].flatMap(key=>row[key] || []).concat(row.edition[0].split(' · ')[0]+row.project[0]).join(' ')).includes(word)));
     const populated = new Set(matches.map(row=>row.project[1]));
     const emptyProjects = projectNames.filter(pair =>
       (!project || project===pair[1]) && !work &&
@@ -71,11 +76,11 @@ async function startLibrary() {
       const img = add('img','',thumbLink);
       img.loading = 'lazy';
       img.decoding = 'async';
-      img.src = 'assets/works/'+row.id+'-thumb.webp';
+      img.src = 'assets/works/'+(row.thumbnail || row.id+'-thumb.webp');
       img.alt = label(row.title);
       const box = add('div','',card);
       box.className = 'labelBlock';
-      add('small',label(row.project)+' / '+label(row.edition),box);
+      add('small',label(row.project)+' / '+editionLabel(row),box);
       const heading = add('h3','',box);
       const permalink = add('a',label(row.title),heading);
       permalink.href = 'library.html?'+new URLSearchParams({lang:english?'en':'zh',work:row.id});
@@ -92,7 +97,11 @@ async function startLibrary() {
         preview.href = 'assets/works/'+page.file;
         const download = add('a',(english?'Download':'下载')+number+' ↓',actions);
         download.href = preview.href;
-        download.download = 'GLA-'+page.file;
+        download.download = page.file.startsWith('GLA-')?page.file:'GLA-'+page.file;
+        if (row.pdf && index===0) {
+          const pdf=add('a',english?'Download PDF ↓':'下载 PDF ↓',actions);
+          pdf.href='assets/works/'+row.pdf;pdf.download=row.pdf;
+        }
       }
     }
   }

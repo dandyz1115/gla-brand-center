@@ -119,7 +119,7 @@ el('export').onclick=async()=>{
 };
 
 async function showArtwork() {
-  const response = await fetch('catalog.json?v=archive5');
+  const response = await fetch('catalog.json?v=archive6');
   if (!response.ok) throw new Error('Catalog unavailable');
   const works = await response.json();
   const index = english ? 1 : 0;
@@ -130,7 +130,7 @@ async function showArtwork() {
     const image = new Image();
     image.alt = work.title[index];
     image.loading = lazy ? 'lazy' : 'eager';
-    image.src = 'assets/works/' + work.id + '-thumb.webp';
+    image.src = 'assets/works/' + (work.thumbnail || work.id + '-thumb.webp');
     const caption = document.createElement('span');
     caption.textContent = work.edition[index] + ' · ' + work.title[index];
     anchor.append(image,caption);
