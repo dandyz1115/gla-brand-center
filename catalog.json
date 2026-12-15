@@ -1,5 +1,99 @@
 [
   {
+    "id": "tour-brazil-2027-zh",
+    "project": [
+      "GLA全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "巴西站 · 圣保罗2027",
+      "Brazil · São Paulo 2027"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "巴西站 · Intermodal South America 2027中文参展海报",
+      "Brazil · Intermodal South America 2027 · Chinese exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "GLA-Brazil-2027-ZH.jpg",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "tour-brazil-2027-zh-thumb.webp",
+    "keywords": "巴西站 圣保罗 Sao Paulo São Paulo Brazil Brasil Intermodal South America 2027 Distrito Anhembi 2027-04-13 2027-04-15 4月13–15日 中文 Chinese",
+    "eventDetails": [
+      "2027年4月13–15日，巴西圣保罗，Distrito Anhembi。",
+      "13–15 April 2027, Distrito Anhembi, São Paulo, Brazil."
+    ],
+    "photoCredit": {
+      "title": "Ponte estaiada Octavio Frias - Sao Paulo",
+      "author": "Marcosleal",
+      "source": "https://commons.wikimedia.org/wiki/File:Ponte_estaiada_Octavio_Frias_-_Sao_Paulo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": [
+        "照片经裁切并叠加蓝白色图层，改编照片沿用同一许可。",
+        "The photograph was cropped and overlaid with blue and white. The adapted photograph uses the same license."
+      ]
+    }
+  },
+  {
+    "id": "tour-brazil-2027-en",
+    "project": [
+      "GLA全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "巴西站 · 圣保罗2027",
+      "Brazil · São Paulo 2027"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "巴西站 · Intermodal South America 2027英文参展海报",
+      "Brazil · Intermodal South America 2027 · English exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "GLA-Brazil-2027-EN.jpg",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "tour-brazil-2027-en-thumb.webp",
+    "keywords": "巴西站 圣保罗 Sao Paulo São Paulo Brazil Brasil Intermodal South America 2027 Distrito Anhembi 2027-04-13 2027-04-15 4月13–15日 英文 English",
+    "eventDetails": [
+      "2027年4月13–15日，巴西圣保罗，Distrito Anhembi。",
+      "13–15 April 2027, Distrito Anhembi, São Paulo, Brazil."
+    ],
+    "photoCredit": {
+      "title": "Ponte estaiada Octavio Frias - Sao Paulo",
+      "author": "Marcosleal",
+      "source": "https://commons.wikimedia.org/wiki/File:Ponte_estaiada_Octavio_Frias_-_Sao_Paulo.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "changes": [
+        "照片经裁切并叠加蓝白色图层，改编照片沿用同一许可。",
+        "The photograph was cropped and overlaid with blue and white. The adapted photograph uses the same license."
+      ]
+    }
+  },
+  {
     "id": "tour-2",
     "project": [
       "GLA全球行",

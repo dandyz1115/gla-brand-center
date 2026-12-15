@@ -37,7 +37,7 @@ let project = matchLabel(projectNames,params.get('project') || '') || params.get
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive23');
+  const response = await fetch('catalog.json?v=archive24');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
@@ -135,6 +135,19 @@ async function startLibrary() {
       const permalink = add('a',label(row.title),heading);
       permalink.href = 'library.html?'+new URLSearchParams({lang:english?'en':'zh',work:row.id});
       add('p',[...(row.kind?[label(row.kind)]:[]),label(row.platform),(english?'Department · ':'部门 · ')+label(row.department)].join(' / '),box);
+      if (row.eventDetails) add('p', label(row.eventDetails), box);
+      if (row.photoCredit) {
+        const credit = row.photoCredit;
+        const line = document.createElement('p');
+        const source = document.createElement('a');
+        source.href = credit.source;
+        source.textContent = credit.title;
+        const license = document.createElement('a');
+        license.href = credit.licenseUrl;
+        license.textContent = credit.license;
+        line.append(source, ' © ' + credit.author + ' · ', license, ' · ', credit.changes[english ? 1 : 0]);
+        box.append(line);
+      }
       if (row.source) {
         const source = add('a',english?'View published source ↗':'查看公开来源 ↗',box);
         source.href = row.source;
