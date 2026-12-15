@@ -135,7 +135,6 @@ async function showArtwork() {
     caption.textContent = work.edition[index] + ' · ' + work.title[index];
     anchor.append(image,caption);
   }
-  linkWork(el('heroWork'),works.find(row=>row.id==='tour-19'),false);
   for (const id of ['conference-2','official-about-us','meeting-20261216-zh']) {
     const anchor = document.createElement('a');
     linkWork(anchor,works.find(row=>row.id===id),true);
