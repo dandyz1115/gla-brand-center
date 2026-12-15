@@ -6,7 +6,7 @@ document.documentElement.lang = english ? 'en' : 'zh-CN';
 const uiEnglish = {
   "项目定稿": "Final artwork",
   "品牌中心": "Brand Center",
-  "GLA全球品牌中心": "GLA Global Brand Center",
+  "GLA品牌视觉中心": "GLA Brand Visual Center",
   "品牌概览": "Overview",
   "视觉规范": "Identity guidelines",
   "视觉应用": "Brand in use",
@@ -24,7 +24,7 @@ const uiEnglish = {
   "部门": "Department",
   "物料类型": "Artwork type",
   "清空筛选": "Clear filters",
-  "返回品牌中心": "Back to Brand Center",
+  "返回GLA品牌视觉中心": "Back to GLA Brand Visual Center",
   "返回项目选择 ↑": "Back to projects ↑",
   "基础识别规范": "Visual identity guidelines",
   "标志、色彩与字体的使用标准": "Using the logo, color palette and typography",
@@ -104,12 +104,20 @@ if (english) {
   document.querySelector('nav').setAttribute('aria-label','Primary navigation');
   for (const input of document.querySelectorAll('[placeholder]')) input.placeholder=t(input.placeholder);
   const logo=document.querySelector('.brand img'); logo.src='assets/GLA-Logo-EN-Blue.svg';logo.alt='GLA Global Logistics Alliance';
-  document.title = location.pathname.includes('library') ? 'Project Standards Library · GLA Global Brand Center' : 'GLA Global Brand Center';
+  document.title = location.pathname.includes('library') ? 'Project Standards Library · GLA Brand Visual Center' : 'GLA Brand Visual Center';
 }
-const languageSwitch = document.querySelector('[data-language]');
-languageURL.searchParams.set('lang',english ? 'zh' : 'en');
-languageSwitch.href=languageURL.href;
-languageSwitch.textContent=english ? '中文' : 'English';
+function updateLanguageLinks() {
+  const current=new URL(location.href);
+  document.querySelector('.locale').setAttribute('aria-label',english?'Language':'语言');
+  for(const link of document.querySelectorAll('[data-language]')) {
+    current.searchParams.set('lang',link.dataset.language);
+    link.href=current.href;
+    if(link.dataset.language===(english?'en':'zh')) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+}
+updateLanguageLinks();
+window.addEventListener('hashchange',updateLanguageLinks);
 const projectNames = [
   ['GLA全球行','GLA Global Tour'],
   ['GLA全球物流企业大会','GLA Global Logistics Conference'],

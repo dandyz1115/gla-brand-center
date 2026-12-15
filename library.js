@@ -37,7 +37,7 @@ let project = matchLabel(projectNames,params.get('project') || '') || params.get
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive15');
+  const response = await fetch('catalog.json?v=archive16');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
@@ -69,8 +69,7 @@ async function startLibrary() {
     update('q',get('query').value.trim());
     for (const [key,id] of Object.entries(fields)) update(key,get(id).value);
     history.replaceState(null,'',url);
-    url.searchParams.set('lang',english ? 'zh' : 'en');
-    document.querySelector('[data-language]').href=url;
+    updateLanguageLinks();
     get('projects').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.project===project)));
     const matches = records.filter(row => (!work || row.id===work) && (!project || row.project[1]===project)
       && Object.entries(fields).every(([key,id]) => !get(id).value || get(id).value===row[key]?.[1])
