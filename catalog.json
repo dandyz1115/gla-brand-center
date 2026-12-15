@@ -83,9 +83,9 @@
     ],
     "pages": [
       {
-        "file": "booth-20.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "booth-20-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ],
     "thumbnail": "booth-20-thumb.webp",
@@ -115,9 +115,9 @@
     ],
     "pages": [
       {
-        "file": "booth-19.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "booth-19-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ],
     "thumbnail": "booth-19-thumb.webp",
@@ -147,9 +147,9 @@
     ],
     "pages": [
       {
-        "file": "tour-7.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-7-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -177,9 +177,9 @@
     ],
     "pages": [
       {
-        "file": "tour-8.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-8-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -207,9 +207,9 @@
     ],
     "pages": [
       {
-        "file": "tour-9.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-9-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -237,9 +237,9 @@
     ],
     "pages": [
       {
-        "file": "tour-10.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-10-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -267,9 +267,9 @@
     ],
     "pages": [
       {
-        "file": "tour-11.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-11-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -297,9 +297,9 @@
     ],
     "pages": [
       {
-        "file": "tour-12.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-12-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -327,9 +327,9 @@
     ],
     "pages": [
       {
-        "file": "tour-13.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-13-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -357,9 +357,9 @@
     ],
     "pages": [
       {
-        "file": "tour-14.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-14-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -537,9 +537,9 @@
     ],
     "pages": [
       {
-        "file": "tour-21.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "tour-21-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -687,9 +687,9 @@
     ],
     "pages": [
       {
-        "file": "muscat-4.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "muscat-4-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -867,9 +867,9 @@
     ],
     "pages": [
       {
-        "file": "booth-17.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "booth-17-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -897,9 +897,9 @@
     ],
     "pages": [
       {
-        "file": "booth-18.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "booth-18-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -927,9 +927,9 @@
     ],
     "pages": [
       {
-        "file": "booth-21.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "booth-21-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -957,9 +957,9 @@
     ],
     "pages": [
       {
-        "file": "booth-22.webp",
-        "width": 3200,
-        "height": 1800
+        "file": "booth-22-full.webp",
+        "width": 3840,
+        "height": 2160
       }
     ]
   },
@@ -1841,9 +1841,9 @@
     ],
     "pages": [
       {
-        "file": "official-about-us.webp",
-        "width": 1398,
-        "height": 3200
+        "file": "official-about-us-full.webp",
+        "width": 1440,
+        "height": 3297
       }
     ],
     "source": "https://www.glafamily.com/en/about-us"
@@ -1903,9 +1903,9 @@
     ],
     "pages": [
       {
-        "file": "official-social-responsibility.webp",
-        "width": 922,
-        "height": 3200
+        "file": "official-social-responsibility-full.webp",
+        "width": 1440,
+        "height": 4997
       }
     ],
     "source": "https://www.glafamily.com/en/social-responsibility"
@@ -1934,9 +1934,9 @@
     ],
     "pages": [
       {
-        "file": "official-tools-and-services.webp",
-        "width": 1099,
-        "height": 3200
+        "file": "official-tools-and-services-full.webp",
+        "width": 1440,
+        "height": 4191
       }
     ],
     "source": "https://www.glafamily.com/en/tools-and-services"
@@ -2649,9 +2649,9 @@
     ],
     "pages": [
       {
-        "file": "sharing-20221130.webp",
-        "width": 3200,
-        "height": 1981
+        "file": "sharing-20221130-full.webp",
+        "width": 3327,
+        "height": 2060
       }
     ],
     "kind": [
