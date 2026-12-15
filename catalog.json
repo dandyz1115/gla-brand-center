@@ -1931,7 +1931,7 @@
     ],
     "pages": [
       {
-        "file": "schedule-202612.webp",
+        "file": "GLA-202612-schedule-Oman.png",
         "width": 1480,
         "height": 2048
       }
@@ -1940,7 +1940,8 @@
       "月度排期",
       "Monthly schedule"
     ],
-    "keywords": ""
+    "keywords": "",
+    "thumbnail": "schedule-202612-oman-thumb.webp"
   },
   {
     "id": "meeting-20261216-en",
