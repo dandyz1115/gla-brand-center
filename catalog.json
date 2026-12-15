@@ -1763,9 +1763,9 @@
     ],
     "pages": [
       {
-        "file": "GLA-202612-schedule-EN-a3284236ed.png",
+        "file": "GLA-202612-schedule-EN-cbec7dba21.png",
         "width": 1480,
-        "height": 2048
+        "height": 1779
       }
     ],
     "kind": [
@@ -1773,7 +1773,7 @@
       "Monthly schedule"
     ],
     "keywords": "",
-    "thumbnail": "GLA-202612-schedule-EN-a3284236ed-thumb.webp"
+    "thumbnail": "GLA-202612-schedule-EN-cbec7dba21-thumb.webp"
   },
   {
     "id": "schedule-202612-zh",
@@ -1799,9 +1799,9 @@
     ],
     "pages": [
       {
-        "file": "GLA-202612-schedule-ZH-b94a7098a6.png",
+        "file": "GLA-202612-schedule-ZH-a97af4031a.png",
         "width": 1480,
-        "height": 2048
+        "height": 1779
       }
     ],
     "kind": [
@@ -1809,7 +1809,47 @@
       "Monthly schedule"
     ],
     "keywords": "",
-    "thumbnail": "GLA-202612-schedule-ZH-b94a7098a6-thumb.webp"
+    "thumbnail": "GLA-202612-schedule-ZH-a97af4031a-thumb.webp"
+  },
+  {
+    "id": "meeting-20261216-speakers-en",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-16 · 货代的未来：AI与数字化转型",
+      "2026-12-16 · The Future of Freight Forwarding: AI & Digitalisation"
+    ],
+    "title": [
+      "12月16日周会 · 五位嘉宾介绍（英文）",
+      "16 December webinar · Five speaker profiles (English)"
+    ],
+    "kind": [
+      "嘉宾介绍",
+      "Speaker profiles"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "keywords": "Vasilis Sakarelos Marinair Cargo Services 16:30 GMT+8 English 英文",
+    "pages": [
+      {
+        "file": "GLA-20261216-Speakers-Marinair-241bd0e744.png",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "GLA-20261216-Speakers-Marinair-241bd0e744-thumb.webp",
+    "eventDetails": [
+      "12月16日 16:30（GMT+8） · Vasilis Sakarelos，Marinair Cargo Services。",
+      "16 December, 4:30 PM (GMT+8) · Vasilis Sakarelos, Marinair Cargo Services."
+    ]
   },
   {
     "id": "meeting-20261216-en",
