@@ -2307,5 +2307,41 @@
       }
     ],
     "thumbnail": "oman-live-overlay-78867141-thumb.webp"
+  },
+  {
+    "id": "open-hour-studio-background",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "Open Hour Meeting",
+      "Open Hour Meeting"
+    ],
+    "kind": [
+      "直播间背景",
+      "Livestream background"
+    ],
+    "title": [
+      "Open Hour Meeting · 直播间背景",
+      "Open Hour Meeting · livestream background"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "keywords": "直播包装 16:9 broadcast studio background",
+    "pages": [
+      {
+        "file": "open-hour-studio-background-12189342.png",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "open-hour-studio-background-thumb.webp"
   }
 ]
