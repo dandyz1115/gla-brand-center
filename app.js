@@ -119,7 +119,7 @@ el('export').onclick=async()=>{
 };
 
 async function showArtwork() {
-  const response = await fetch('catalog.json?v=archive10');
+  const response = await fetch('catalog.json?v=archive11');
   if (!response.ok) throw new Error('Catalog unavailable');
   const works = await response.json();
   const index = english ? 1 : 0;
@@ -136,7 +136,7 @@ async function showArtwork() {
     anchor.append(image,caption);
   }
   linkWork(el('heroWork'),works.find(row=>row.id==='tour-19'),false);
-  for (const id of ['conference-2','official-about-us','oman-webinar']) {
+  for (const id of ['conference-2','official-about-us','meeting-20261216-zh']) {
     const anchor = document.createElement('a');
     linkWork(anchor,works.find(row=>row.id===id),true);
     el('featured').append(anchor);

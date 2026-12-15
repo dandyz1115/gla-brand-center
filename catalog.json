@@ -994,40 +994,6 @@
     ]
   },
   {
-    "id": "oman-webinar",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-12-09 · 阿曼物流",
-      "9 Dec 2026 · Oman logistics"
-    ],
-    "platform": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "阿曼物流直播预告",
-      "Oman Logistics webinar announcement"
-    ],
-    "pages": [
-      {
-        "file": "oman-webinar.webp",
-        "width": 2160,
-        "height": 1215
-      }
-    ],
-    "kind": [
-      "直播预告",
-      "Webinar announcement"
-    ]
-  },
-  {
     "id": "conference-2",
     "project": [
       "GLA全球物流企业大会",
@@ -1942,42 +1908,6 @@
     "source": "https://www.glafamily.com/en/tools-and-services"
   },
   {
-    "id": "sharing-20220915-0",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2022-09-15 · 首场新会员分享会",
-      "2022-09-15 · First new member sharing meeting"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "首场新会员分享会 · 主视觉",
-      "First new member sharing meeting · welcome poster"
-    ],
-    "pages": [
-      {
-        "file": "sharing-20220915-0.webp",
-        "width": 800,
-        "height": 450
-      }
-    ],
-    "kind": [
-      "活动主视觉",
-      "Event poster"
-    ],
-    "keywords": "",
-    "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
-  },
-  {
     "id": "sharing-20220915-1",
     "project": [
       "GLA线上会议",
@@ -2626,113 +2556,6 @@
     "source": "https://www.glafamily.com/en/news/1465/the-1st-gla-new-member-sharing-meeting-concluded-successfully-sept-15-2022"
   },
   {
-    "id": "sharing-20221130",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2022-11-30 · 新会员分享会",
-      "2022-11-30 · New member sharing meeting"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "11月新会员分享会 · 回顾封面",
-      "November new member sharing meeting · recap cover"
-    ],
-    "pages": [
-      {
-        "file": "sharing-20221130-full.webp",
-        "width": 3327,
-        "height": 2060
-      }
-    ],
-    "kind": [
-      "活动回顾",
-      "Event recap"
-    ],
-    "keywords": "",
-    "source": "https://www.glafamily.com/en/news/1576/gla-november-new-member-sharing-meeting-was-successfully-concluded"
-  },
-  {
-    "id": "weekly-202609",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-09-16 / 2026-09-23 · 泰国大会周会",
-      "2026-09-16 / 2026-09-23 · Thailand conference weekly webinar"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "泰国大会每周线上研讨会",
-      "Thailand conference weekly webinar"
-    ],
-    "pages": [
-      {
-        "file": "weekly-202609.webp",
-        "width": 1080,
-        "height": 1080
-      }
-    ],
-    "kind": [
-      "周会海报",
-      "Weekly webinar poster"
-    ],
-    "keywords": "",
-    "source": "https://www.glafamilyevent.com/en/online-meeting"
-  },
-  {
-    "id": "schedule-202607",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-07 · 线上会议排期",
-      "2026-07 · Online meeting schedule"
-    ],
-    "platform": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "7月线上会议排期 · 英文",
-      "July online meeting schedule · English"
-    ],
-    "pages": [
-      {
-        "file": "schedule-202607.webp",
-        "width": 1620,
-        "height": 2243
-      }
-    ],
-    "kind": [
-      "月度排期",
-      "Monthly schedule"
-    ],
-    "keywords": "GLA Open Hour Meeting weekly bi-weekly monthly 日会 周会 双周会 月会"
-  },
-  {
     "id": "schedule-202612",
     "project": [
       "GLA线上会议",
@@ -2764,76 +2587,6 @@
     "kind": [
       "月度排期",
       "Monthly schedule"
-    ],
-    "keywords": ""
-  },
-  {
-    "id": "monthly-20261125",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-11-25 · 11月月会",
-      "2026-11-25 · November monthly meeting"
-    ],
-    "platform": [
-      "社交媒体",
-      "Social media"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "11月线上月会 · 英文海报",
-      "November monthly online meeting · English poster"
-    ],
-    "pages": [
-      {
-        "file": "monthly-20261125.webp",
-        "width": 2160,
-        "height": 2160
-      }
-    ],
-    "kind": [
-      "月会海报",
-      "Monthly meeting poster"
-    ],
-    "keywords": ""
-  },
-  {
-    "id": "oman-20261209-zh",
-    "project": [
-      "GLA线上会议",
-      "GLA Online Meetings"
-    ],
-    "edition": [
-      "2026-12-09 · 阿曼物流",
-      "9 Dec 2026 · Oman logistics"
-    ],
-    "platform": [
-      "视频封面",
-      "Video cover"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "阿曼站中文直播封面",
-      "Live from Oman · Chinese cover"
-    ],
-    "pages": [
-      {
-        "file": "oman-20261209-zh.webp",
-        "width": 1080,
-        "height": 1440
-      }
-    ],
-    "kind": [
-      "直播封面",
-      "Livestream cover"
     ],
     "keywords": ""
   },
