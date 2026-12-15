@@ -77,6 +77,7 @@ const uiEnglish = {
   "建议使用鸿蒙 Sans SC。此处优先使用设备已安装的字体。": "HarmonyOS Sans SC is recommended. This preview uses fonts installed on your device.",
   "选择模板并编辑文字，预览与 PNG 导出均在浏览器中完成。": "Choose a template and edit the copy. Preview and PNG export run in your browser.",
   "国际物流伙伴交流": "Global logistics exchange",
+  "GLA全球物流企业大会": "GLA Global Logistics Conference",
   "围绕跨境运输与港口协作，交流业务需求，探索伙伴合作。": "Explore cross-border transport, port operations and new partnerships.",
   "了解合作机会": "Explore partnerships",
   "物流伙伴交流会": "Logistics partner forum",
