@@ -5,11 +5,12 @@ const params = new URLSearchParams(location.search);
 const get = id => document.getElementById(id);
 const label = pair => pair[english ? 1 : 0];
 let work = params.get('work') || '';
-let project = params.get('project') || '';
+const matchLabel = (choices,value) => choices.find(pair=>pair.some(label=>normalizeSearch(label)===normalizeSearch(value)))?.[1];
+let project = matchLabel(projectNames,params.get('project') || '') || params.get('project') || '';
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive4');
+  const response = await fetch('catalog.json?v=archive5');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
@@ -23,7 +24,7 @@ async function startLibrary() {
     const select = get(id);
     select.add(new Option(english ? 'All' : '全部', ''));
     for (const pair of choices(key)) select.add(new Option(label(pair),pair[1]));
-    select.value = params.get(key) || '';
+    select.value = matchLabel(choices(key),params.get(key) || '') || '';
     select.onchange = () => { work=''; render(); };
   }
   for (const pair of [['全部项目',''], ...projectNames]) {
