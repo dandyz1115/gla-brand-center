@@ -2077,7 +2077,7 @@
     ],
     "pages": [
       {
-        "file": "GLA-20261216-ZH-d1b2cefd.jpg",
+        "file": "GLA-20261216-ZH-286ae142.jpg",
         "width": 2048,
         "height": 2048
       }
@@ -2087,8 +2087,9 @@
       "Session poster"
     ],
     "keywords": "16:30 GMT+8 开放参与 Open to all",
-    "thumbnail": "meeting-20261216-zh-d1b2cefd-thumb.webp",
-    "pdf": "GLA-20261216-ZH-3452e11a.pdf"
+    "thumbnail": "meeting-20261216-zh-286ae142-thumb.webp",
+    "pdf": "GLA-20261216-ZH-3452e11a.pdf",
+    "priorPdf": true
   },
   {
     "id": "meeting-20261223-zh",
@@ -2114,7 +2115,7 @@
     ],
     "pages": [
       {
-        "file": "GLA-20261223-ZH-5815b27f.jpg",
+        "file": "GLA-20261223-ZH-5a7e791a.jpg",
         "width": 2048,
         "height": 2048
       }
@@ -2124,8 +2125,9 @@
       "Session poster"
     ],
     "keywords": "16:30 GMT+8 注册会员 Registered members only",
-    "thumbnail": "meeting-20261223-zh-5815b27f-thumb.webp",
-    "pdf": "GLA-20261223-ZH-6f88cca6.pdf"
+    "thumbnail": "meeting-20261223-zh-5a7e791a-thumb.webp",
+    "pdf": "GLA-20261223-ZH-6f88cca6.pdf",
+    "priorPdf": true
   },
   {
     "id": "meeting-20261229-zh",
@@ -2151,7 +2153,7 @@
     ],
     "pages": [
       {
-        "file": "GLA-20261229-ZH-fed29d07.jpg",
+        "file": "GLA-20261229-ZH-d9d9ce14.jpg",
         "width": 2048,
         "height": 2048
       }
@@ -2161,8 +2163,9 @@
       "Session poster"
     ],
     "keywords": "16:30 GMT+8 注册会员 Registered members only",
-    "thumbnail": "meeting-20261229-zh-fed29d07-thumb.webp",
-    "pdf": "GLA-20261229-ZH-0997ba5c.pdf"
+    "thumbnail": "meeting-20261229-zh-d9d9ce14-thumb.webp",
+    "pdf": "GLA-20261229-ZH-0997ba5c.pdf",
+    "priorPdf": true
   },
   {
     "id": "online-nov-panel",

@@ -37,7 +37,7 @@ let project = matchLabel(projectNames,params.get('project') || '') || params.get
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive16');
+  const response = await fetch('catalog.json?v=archive17');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
@@ -124,7 +124,7 @@ async function startLibrary() {
         download.href = preview.href;
         download.download = page.file.startsWith('GLA-')?page.file:'GLA-'+page.file;
         if (row.pdf && index===0) {
-          const pdf=add('a',english?'Download PDF ↓':'下载 PDF ↓',actions);
+          const pdf=add('a',row.priorPdf?(english?'Previous PDF ↓':'上一版 PDF ↓'):(english?'Download PDF ↓':'下载 PDF ↓'),actions);
           pdf.href='assets/works/'+row.pdf;pdf.download=row.pdf;
         }
       }
