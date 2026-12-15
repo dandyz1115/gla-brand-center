@@ -4,6 +4,7 @@ const english = (languageURL.searchParams.get('lang') || localStorage.getItem('g
 localStorage.setItem('gla-language', english ? 'en' : 'zh');
 document.documentElement.lang = english ? 'en' : 'zh-CN';
 const uiEnglish = {
+  "项目定稿": "Final artwork",
   "品牌中心": "Brand Center",
   "GLA 全球品牌中心": "GLA Global Brand Center",
   "品牌概览": "Overview",
@@ -80,7 +81,7 @@ const uiEnglish = {
   "物流伙伴交流会": "Logistics partner forum",
   "与行业伙伴面对面交流，分享业务经验与合作需求。": "Meet industry partners to share experience and explore new opportunities.",
   "了解活动详情": "Explore the event",
-  "按项目查找公开排版示例。部门标签表示适用团队。": "Explore public layout examples by project. Department tags indicate intended teams.",
+  "按项目、场次、平台和负责部门查找定稿。": "Find final artwork by project, event, platform and responsible department.",
   "届次 / 场次": "Edition / session",
   "已复制": "Copied",
   "请手动复制": "Copy manually",

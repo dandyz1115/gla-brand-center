@@ -117,3 +117,29 @@ el('export').onclick=async()=>{
   }catch{el('status').textContent=t('导出失败，请重新加载页面。');}
   finally{button.disabled=false;}
 };
+
+async function showArtwork() {
+  const response = await fetch('catalog.json?v=archive1');
+  if (!response.ok) throw new Error('Catalog unavailable');
+  const works = await response.json();
+  const index = english ? 1 : 0;
+  const projects = new Set(works.map(row => row.project[1])).size;
+  el('workCount').textContent = english ? `${projects} projects · ${works.length} works ↗` : `${projects} 个项目 · ${works.length} 件定稿 ↗`;
+  function linkWork(anchor, work, lazy) {
+    anchor.href = 'library.html?' + new URLSearchParams({lang:english?'en':'zh',work:work.id});
+    const image = new Image();
+    image.alt = work.title[index];
+    image.loading = lazy ? 'lazy' : 'eager';
+    image.src = 'assets/works/' + work.id + '-thumb.webp';
+    const caption = document.createElement('span');
+    caption.textContent = work.edition[index] + ' · ' + work.title[index];
+    anchor.append(image,caption);
+  }
+  linkWork(el('heroWork'),works.find(row=>row.id==='tour-19'),false);
+  for (const id of ['conference-2','muscat-6','oman-webinar']) {
+    const anchor = document.createElement('a');
+    linkWork(anchor,works.find(row=>row.id===id),true);
+    el('featured').append(anchor);
+  }
+}
+showArtwork().catch(()=>{el('workCount').textContent=english?'Open library ↗':'打开标准库 ↗'});

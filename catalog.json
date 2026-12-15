@@ -1,117 +1,1932 @@
 [
   {
-    "id": "bangkok",
+    "id": "tour-1",
     "project": [
-      "大会",
-      "Conference"
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "2027 年度日程",
+      "2027 schedule"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "英文宽屏日程",
+      "English landscape schedule"
+    ],
+    "pages": [
+      {
+        "file": "tour-1.webp",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "tour-2",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "2027 年度日程",
+      "2027 schedule"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "英文竖版日程",
+      "English portrait schedule"
+    ],
+    "pages": [
+      {
+        "file": "tour-2.webp",
+        "width": 896,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "tour-3",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "2027 年度日程",
+      "2027 schedule"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "中文宽屏日程",
+      "Chinese landscape schedule"
+    ],
+    "pages": [
+      {
+        "file": "tour-3.webp",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "tour-4",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "2027 年度日程",
+      "2027 schedule"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "中文竖版日程",
+      "Chinese portrait schedule"
+    ],
+    "pages": [
+      {
+        "file": "tour-4.webp",
+        "width": 896,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "tour-5",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波站 · 中文参展海报",
+      "Ningbo · Chinese exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-5.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-6",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波站 · 英文参展海报",
+      "Ningbo · English exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-6.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-7",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "伊斯坦布尔站 · 2026",
+      "Istanbul · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "伊斯坦布尔站 · 中文参展海报",
+      "Istanbul · Chinese exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-7.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-8",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "伊斯坦布尔站 · 2026",
+      "Istanbul · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "伊斯坦布尔站 · 英文参展海报",
+      "Istanbul · English exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-8.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-9",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡站 · 中文参展海报",
+      "Singapore · Chinese exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-9.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-10",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡站 · 英文参展海报",
+      "Singapore · English exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-10.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-11",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "深圳站 · 2026",
+      "Shenzhen · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳站 · 中文参展海报",
+      "Shenzhen · Chinese exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-11.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-12",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "深圳站 · 2026",
+      "Shenzhen · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳站 · 英文参展海报",
+      "Shenzhen · English exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-12.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-13",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "孟买站 · 2026",
+      "Mumbai · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "孟买站 · 中文参展海报",
+      "Mumbai · Chinese exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-13.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-14",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "孟买站 · 2026",
+      "Mumbai · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "孟买站 · 英文参展海报",
+      "Mumbai · English exhibition poster"
+    ],
+    "pages": [
+      {
+        "file": "tour-14.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "tour-15",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "2026 联展招募",
+      "2026 co-exhibition recruitment"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "联展招募 · 文章首图",
+      "Exhibitor recruitment · article cover"
+    ],
+    "pages": [
+      {
+        "file": "tour-15.webp",
+        "width": 1800,
+        "height": 766
+      }
+    ]
+  },
+  {
+    "id": "tour-16",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "2026 联展招募",
+      "2026 co-exhibition recruitment"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "联展招募 · 方图",
+      "Exhibitor recruitment · square cover"
+    ],
+    "pages": [
+      {
+        "file": "tour-16.webp",
+        "width": 766,
+        "height": 766
+      }
+    ]
+  },
+  {
+    "id": "tour-18",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡站 · 英文官网封面",
+      "Singapore · English website cover"
+    ],
+    "pages": [
+      {
+        "file": "tour-18.webp",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "tour-19",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波站 · 英文官网封面",
+      "Ningbo · English website cover"
+    ],
+    "pages": [
+      {
+        "file": "tour-19.webp",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "tour-20",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "伊斯坦布尔站 · 2026",
+      "Istanbul · 2026"
+    ],
+    "platform": [
+      "官网",
+      "Website"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "伊斯坦布尔站 · 英文官网封面",
+      "Istanbul · English website cover"
+    ],
+    "pages": [
+      {
+        "file": "tour-20.webp",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "tour-21",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "马斯喀特站 · 展位邀约",
+      "Muscat · booth invitation"
+    ],
+    "pages": [
+      {
+        "file": "tour-21.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "muscat-0",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "展位位置图 · 英文",
+      "Booth location · English"
+    ],
+    "pages": [
+      {
+        "file": "muscat-0.webp",
+        "width": 1536,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "muscat-1",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "展位位置图 · 中文",
+      "Booth location · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "muscat-1.webp",
+        "width": 1536,
+        "height": 2048
+      }
+    ]
+  },
+  {
+    "id": "muscat-2",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "全球行海报 · 英文",
+      "Tour poster · English"
+    ],
+    "pages": [
+      {
+        "file": "muscat-2.webp",
+        "width": 2400,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "muscat-3",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "全球行海报 · 中文",
+      "Tour poster · Chinese"
+    ],
+    "pages": [
+      {
+        "file": "muscat-3.webp",
+        "width": 2400,
+        "height": 1350
+      }
+    ]
+  },
+  {
+    "id": "muscat-4",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "联展邀约 · 英文",
+      "Co-exhibition invitation · English"
+    ],
+    "pages": [
+      {
+        "file": "muscat-4.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "muscat-6",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "视频封面",
+      "Video cover"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "视频横版封面 · 英文",
+      "Landscape video cover · English"
+    ],
+    "pages": [
+      {
+        "file": "muscat-6.webp",
+        "width": 2560,
+        "height": 1440
+      }
+    ]
+  },
+  {
+    "id": "muscat-7",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "视频封面",
+      "Video cover"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "视频竖版封面 · 英文",
+      "Portrait video cover · English"
+    ],
+    "pages": [
+      {
+        "file": "muscat-7.webp",
+        "width": 1086,
+        "height": 1448
+      }
+    ]
+  },
+  {
+    "id": "muscat-8",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "马斯喀特站 · 2026",
+      "Muscat · 2026"
+    ],
+    "platform": [
+      "视频封面",
+      "Video cover"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "视频竖版封面 · 双语",
+      "Portrait video cover · bilingual"
+    ],
+    "pages": [
+      {
+        "file": "muscat-8.webp",
+        "width": 1086,
+        "height": 1448
+      }
+    ]
+  },
+  {
+    "id": "cilf-panel-15",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "深圳站 · 2026",
+      "Shenzhen · 2026"
+    ],
+    "platform": [
+      "展位背板",
+      "Booth backdrop"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳物博会 · 会员网络背板",
+      "CILF · member network backdrop"
+    ],
+    "pages": [
+      {
+        "file": "cilf-panel-15.webp",
+        "width": 2048,
+        "height": 1138
+      }
+    ]
+  },
+  {
+    "id": "cilf-panel-16",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十六届 · 深圳",
+      "16th · Shenzhen"
+    ],
+    "platform": [
+      "展位背板",
+      "Booth backdrop"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳物博会 · 大会宣传背板",
+      "CILF · conference backdrop"
+    ],
+    "pages": [
+      {
+        "file": "cilf-panel-16.webp",
+        "width": 2048,
+        "height": 1138
+      }
+    ]
+  },
+  {
+    "id": "booth-17",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "孟买站 · 2026",
+      "Mumbai · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "孟买 · 展位号邀约（中文）",
+      "Mumbai · booth invitation (Chinese)"
+    ],
+    "pages": [
+      {
+        "file": "booth-17.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "booth-18",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "孟买站 · 2026",
+      "Mumbai · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "孟买 · 展位号邀约（英文）",
+      "Mumbai · booth invitation (English)"
+    ],
+    "pages": [
+      {
+        "file": "booth-18.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "booth-19",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波 · 展位号邀约（英文）",
+      "Ningbo · booth invitation (English)"
+    ],
+    "pages": [
+      {
+        "file": "booth-19.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "booth-20",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波 · 展位号邀约（中文）",
+      "Ningbo · booth invitation (Chinese)"
+    ],
+    "pages": [
+      {
+        "file": "booth-20.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "booth-21",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡 · 展位号邀约（中文）",
+      "Singapore · booth invitation (Chinese)"
+    ],
+    "pages": [
+      {
+        "file": "booth-21.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "booth-22",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡 · 展位号邀约（英文）",
+      "Singapore · booth invitation (English)"
+    ],
+    "pages": [
+      {
+        "file": "booth-22.webp",
+        "width": 3200,
+        "height": 1800
+      }
+    ]
+  },
+  {
+    "id": "shenzhen-cover",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "深圳站 · 2026",
+      "Shenzhen · 2026"
+    ],
+    "platform": [
+      "视频封面",
+      "Video cover"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳站预热视频封面",
+      "Shenzhen teaser cover"
+    ],
+    "pages": [
+      {
+        "file": "shenzhen-cover.webp",
+        "width": 1086,
+        "height": 1448
+      }
+    ]
+  },
+  {
+    "id": "oman-webinar",
+    "project": [
+      "GLA 线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-09 · 阿曼物流",
+      "9 Dec 2026 · Oman logistics"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "阿曼物流直播预告",
+      "Oman Logistics webinar announcement"
+    ],
+    "pages": [
+      {
+        "file": "oman-webinar.webp",
+        "width": 2160,
+        "height": 1215
+      }
+    ]
+  },
+  {
+    "id": "conference-2",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "入口门头",
+      "Entrance sign"
+    ],
+    "pages": [
+      {
+        "file": "conference-2.webp",
+        "width": 1600,
+        "height": 806
+      }
+    ]
+  },
+  {
+    "id": "conference-3",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "北广场双面背景板",
+      "North plaza two-sided backdrop"
+    ],
+    "pages": [
+      {
+        "file": "conference-3-1.webp",
+        "width": 1600,
+        "height": 800
+      },
+      {
+        "file": "conference-3-2.webp",
+        "width": 1600,
+        "height": 800
+      }
+    ]
+  },
+  {
+    "id": "conference-4",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "台阶标志",
+      "Stairway branding"
+    ],
+    "pages": [
+      {
+        "file": "conference-4.webp",
+        "width": 1600,
+        "height": 458
+      }
+    ]
+  },
+  {
+    "id": "conference-6",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "双面围挡",
+      "Two-sided hoarding"
+    ],
+    "pages": [
+      {
+        "file": "conference-6-1.webp",
+        "width": 1600,
+        "height": 1067
+      },
+      {
+        "file": "conference-6-2.webp",
+        "width": 1600,
+        "height": 1067
+      }
+    ]
+  },
+  {
+    "id": "conference-10",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "天桥导视",
+      "Footbridge sign"
+    ],
+    "pages": [
+      {
+        "file": "conference-10.webp",
+        "width": 1600,
+        "height": 120
+      }
+    ]
+  },
+  {
+    "id": "conference-12",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "广场主背景",
+      "Plaza backdrop"
+    ],
+    "pages": [
+      {
+        "file": "conference-12.webp",
+        "width": 1600,
+        "height": 364
+      }
+    ]
+  },
+  {
+    "id": "conference-15",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "护栏导视",
+      "Barrier sign"
+    ],
+    "pages": [
+      {
+        "file": "conference-15.webp",
+        "width": 1600,
+        "height": 99
+      }
+    ]
+  },
+  {
+    "id": "conference-17",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十四届 · 深圳",
+      "14th · Shenzhen"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "多语欢迎墙",
+      "Multilingual welcome wall"
+    ],
+    "pages": [
+      {
+        "file": "conference-17.webp",
+        "width": 1600,
+        "height": 800
+      }
+    ]
+  },
+  {
+    "id": "conference-20",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
+    ],
+    "edition": [
+      "第十五届 · 曼谷",
+      "15th · Bangkok"
+    ],
+    "platform": [
+      "会场展示",
+      "Venue graphics"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "曼谷大会现场推广画面",
+      "Bangkok conference promotion"
+    ],
+    "pages": [
+      {
+        "file": "conference-20.webp",
+        "width": 1600,
+        "height": 961
+      }
+    ]
+  },
+  {
+    "id": "wechat-0",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "伊斯坦布尔站 · 2026",
+      "Istanbul · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "伊斯坦布尔 · 文章首图",
+      "Istanbul · Article cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-0.webp",
+        "width": 2350,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-1",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "孟买站 · 2026",
+      "Mumbai · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "孟买 · 文章首图",
+      "Mumbai · Article cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-1.webp",
+        "width": 2350,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-2",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波 · 文章首图",
+      "Ningbo · Article cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-2.webp",
+        "width": 2350,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-3",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡 · 文章首图",
+      "Singapore · Article cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-3.webp",
+        "width": 2350,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-4",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "深圳站 · 2026",
+      "Shenzhen · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳 · 文章首图",
+      "Shenzhen · Article cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-4.webp",
+        "width": 2350,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-5",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "伊斯坦布尔站 · 2026",
+      "Istanbul · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "伊斯坦布尔 · 中文方图",
+      "Istanbul · Chinese square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-5.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-6",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "伊斯坦布尔站 · 2026",
+      "Istanbul · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "伊斯坦布尔 · 英文方图",
+      "Istanbul · English square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-6.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-7",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "孟买站 · 2026",
+      "Mumbai · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "孟买 · 中文方图",
+      "Mumbai · Chinese square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-7.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-8",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "孟买站 · 2026",
+      "Mumbai · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "孟买 · 英文方图",
+      "Mumbai · English square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-8.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-9",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波 · 中文方图",
+      "Ningbo · Chinese square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-9.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-10",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "宁波站 · 2026",
+      "Ningbo · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "宁波 · 英文方图",
+      "Ningbo · English square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-10.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-11",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡 · 中文方图",
+      "Singapore · Chinese square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-11.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-12",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "新加坡站 · 2026",
+      "Singapore · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "新加坡 · 英文方图",
+      "Singapore · English square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-12.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-13",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "深圳站 · 2026",
+      "Shenzhen · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳 · 中文方图",
+      "Shenzhen · Chinese square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-13.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "wechat-14",
+    "project": [
+      "GLA 全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "深圳站 · 2026",
+      "Shenzhen · 2026"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "深圳 · 英文方图",
+      "Shenzhen · English square cover"
+    ],
+    "pages": [
+      {
+        "file": "wechat-14.webp",
+        "width": 1000,
+        "height": 1000
+      }
+    ]
+  },
+  {
+    "id": "bangkok-2023-lockup",
+    "project": [
+      "GLA 全球物流企业大会",
+      "GLA Global Logistics Conference"
     ],
     "edition": [
       "第八届 · 曼谷",
       "8th · Bangkok"
     ],
     "platform": [
-      "官网",
-      "Website"
+      "大会识别标志",
+      "Conference identity"
     ],
     "department": [
-      "会展部",
-      "Conference & Exhibition"
+      "待确认",
+      "Unconfirmed"
     ],
     "title": [
-      "曼谷大会 · 横幅排版",
-      "Bangkok conference banner"
+      "第八届大会组合标志",
+      "8th conference logo lockup"
+    ],
+    "pages": [
+      {
+        "file": "bangkok-2023-lockup.webp",
+        "width": 665,
+        "height": 123
+      }
     ]
   },
   {
-    "id": "dubai",
-    "project": [
-      "大会",
-      "Conference"
-    ],
-    "edition": [
-      "第十二届 · 迪拜",
-      "12th · Dubai"
-    ],
-    "platform": [
-      "社交媒体",
-      "Social media"
-    ],
-    "department": [
-      "市场部",
-      "Marketing"
-    ],
-    "title": [
-      "迪拜大会 · 方图排版",
-      "Dubai conference square"
-    ]
-  },
-  {
-    "id": "network",
-    "project": [
-      "物流业务",
-      "Logistics"
-    ],
-    "edition": [
-      "通用",
-      "General"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "品牌部",
-      "Brand"
-    ],
-    "title": [
-      "物流网络 · 横幅排版",
-      "Logistics network banner"
-    ]
-  },
-  {
-    "id": "partners",
-    "project": [
-      "物流业务",
-      "Logistics"
-    ],
-    "edition": [
-      "通用",
-      "General"
-    ],
-    "platform": [
-      "社交媒体",
-      "Social media"
-    ],
-    "department": [
-      "业务部",
-      "Business"
-    ],
-    "title": [
-      "伙伴交流 · 方图排版",
-      "Partner exchange square"
-    ]
-  },
-  {
-    "id": "tour",
+    "id": "tour-24",
     "project": [
       "GLA 全球行",
       "GLA Global Tour"
     ],
     "edition": [
-      "通用",
-      "General"
+      "73 号展位",
+      "Booth 73"
     ],
     "platform": [
-      "官网",
-      "Website"
+      "展位背板",
+      "Booth backdrop"
     ],
     "department": [
-      "市场部",
-      "Marketing"
+      "待确认",
+      "Unconfirmed"
     ],
     "title": [
-      "全球行 · 城市站封面",
-      "Global Tour city cover"
+      "73 号展位 · 竖版背板",
+      "Booth 73 · vertical backdrop"
+    ],
+    "pages": [
+      {
+        "file": "tour-24.webp",
+        "width": 1475,
+        "height": 2048
+      }
     ]
   }
 ]
