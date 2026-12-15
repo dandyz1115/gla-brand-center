@@ -14,3 +14,14 @@
 #art-close{background:white;border:1px solid var(--line);color:var(--blue)}
 #art-download{color:white;background:var(--blue);text-decoration:none}
 .art-trigger{background:transparent;border:0;padding:0;cursor:zoom-in;display:block}
+
+.by-edition{display:grid;grid-template-columns:clamp(170px,18%,220px) minmax(0,1fr);gap:24px;align-items:start}
+#editionRail{margin-top:18px;border:1px solid var(--line);border-radius:5px;padding:14px;background:var(--pale)}
+#editionRail h2{font-size:17px;margin:0 0 10px}
+#editionButtons{display:grid;gap:4px}
+#editionButtons button{display:flex;align-items:center;justify-content:space-between;gap:10px;border:0;border-radius:4px;background:transparent;color:var(--blue);text-align:start;padding:9px 10px}
+#editionButtons button:hover{background:white}
+#editionButtons button[aria-pressed=true]{background:var(--blue);color:white}
+#editionButtons span{font-variant-numeric:tabular-nums}
+@media(min-width:941px){.finder:has(#eventFilter[hidden]){grid-template-columns:1.4fr repeat(3,minmax(0,1fr)) auto}}
+@media(max-width:760px){.by-edition{display:block}#editionButtons{display:flex;flex-wrap:wrap}#editionButtons button{background:white}}

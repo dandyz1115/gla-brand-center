@@ -58,7 +58,19 @@ async function startLibrary() {
     const button = add('button', pair[1] ? label(pair) : t('全部项目'), get('projects'));
     if (!pair[1] && english) button.textContent='All projects';
     button.dataset.project = pair[1];
-    button.onclick = () => { project = pair[1]; work=''; render(); };
+    button.onclick = () => { if (project !== pair[1]) get('event').value=''; project = pair[1]; work=''; render(); };
+  }
+  const conference = 'GLA Global Logistics Conference';
+  const editions = new Map(records.filter(row => row.project[1] === conference)
+    .map(row => [row.edition[1], row.edition]));
+  const ordered = [...editions.values()].sort((a,b) => parseInt(b[1]) - parseInt(a[1]));
+  get('editionHeading').textContent = english ? 'Conference editions' : '大会届次';
+  for (const [value,title] of [['', english ? 'All editions' : '全部届次'],
+    ...ordered.map(pair => [pair[1],label(pair)])]) {
+    const button = add('button',title,get('editionButtons'));
+    button.dataset.edition = value;
+    add('span','',button);
+    button.onclick = () => { get('event').value=value; work=''; render(); };
   }
   function render() {
     const query = normalizeSearch(get('query').value);
@@ -71,9 +83,23 @@ async function startLibrary() {
     history.replaceState(null,'',url);
     updateLanguageLinks();
     get('projects').querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed',String(b.dataset.project===project)));
-    const matches = records.filter(row => (!work || row.id===work) && (!project || row.project[1]===project)
-      && Object.entries(fields).every(([key,id]) => !get(id).value || get(id).value===row[key]?.[1])
+    const candidates = records.filter(row => (!work || row.id===work) && (!project || row.project[1]===project)
+      && Object.entries(fields).every(([key,id]) => key==='edition' || !get(id).value || get(id).value===row[key]?.[1])
       && query.split(/\s+/).every(word=>normalizeSearch([...keys,'title','keywords'].flatMap(key=>row[key] || []).concat(row.edition[0].split(' · ')[0]+row.project[0]).join(' ')).includes(word)));
+    const edition = get('event').value;
+    const matches = candidates.filter(row => !edition || row.edition[1] === edition);
+    const showRail = project === conference;
+    get('editionRail').hidden = !showRail;
+    get('eventFilter').hidden = showRail;
+    get('collection').classList.toggle('by-edition',showRail);
+    if (showRail) {
+      for (const button of get('editionButtons').children) {
+        const value = button.dataset.edition;
+        button.setAttribute('aria-pressed',String(value === edition));
+        button.lastElementChild.textContent = value
+          ? candidates.filter(row => row.edition[1] === value).length : candidates.length;
+      }
+    }
     const populated = new Set(matches.map(row=>row.project[1]));
     const emptyProjects = projectNames.filter(pair =>
       (!project || project===pair[1]) && !work &&
