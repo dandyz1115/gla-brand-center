@@ -2163,5 +2163,149 @@
     "keywords": "16:30 GMT+8 注册会员 Registered members only",
     "thumbnail": "meeting-20261229-zh-fed29d07-thumb.webp",
     "pdf": "GLA-20261229-ZH-0997ba5c.pdf"
+  },
+  {
+    "id": "online-nov-panel",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-11-25 · 月度线上会议",
+      "2026-11-25 · Monthly online meeting"
+    ],
+    "title": [
+      "11月25日月会 · 七人嘉宾介绍",
+      "25 November monthly meeting · seven speaker profiles"
+    ],
+    "kind": [
+      "嘉宾介绍",
+      "Speaker profiles"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "keywords": "16:9 16比9 人物介绍",
+    "pages": [
+      {
+        "file": "online-nov-panel-da007324.png",
+        "width": 2160,
+        "height": 1215
+      }
+    ],
+    "thumbnail": "online-nov-panel-da007324-thumb.webp"
+  },
+  {
+    "id": "online-dec-panel",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-09 · 中东物流周会",
+      "2026-12-09 · Middle East logistics webinar"
+    ],
+    "title": [
+      "12月9日中东物流周会 · 四人嘉宾介绍",
+      "9 December Middle East logistics webinar · four speaker profiles"
+    ],
+    "kind": [
+      "嘉宾介绍",
+      "Speaker profiles"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "keywords": "16:9 16比9 人物介绍",
+    "pages": [
+      {
+        "file": "online-dec-panel-b99091c6.png",
+        "width": 2160,
+        "height": 1215
+      }
+    ],
+    "thumbnail": "online-dec-panel-b99091c6-thumb.webp"
+  },
+  {
+    "id": "oman-20261209-zh",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-09 · 阿曼站直播",
+      "2026-12-09 · Live from Oman"
+    ],
+    "title": [
+      "阿曼站 · 中文直播封面",
+      "Live from Oman · Chinese livestream cover"
+    ],
+    "kind": [
+      "直播封面",
+      "Livestream cover"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "keywords": "阿曼 Oman live 直播",
+    "pages": [
+      {
+        "file": "oman-20261209-zh-d30acbbc.png",
+        "width": 1080,
+        "height": 1440
+      }
+    ],
+    "thumbnail": "oman-20261209-zh-d30acbbc-thumb.webp"
+  },
+  {
+    "id": "oman-live-overlay",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-09 · 阿曼站直播",
+      "2026-12-09 · Live from Oman"
+    ],
+    "title": [
+      "阿曼站 · 竖屏直播包装",
+      "Live from Oman · portrait livestream overlay"
+    ],
+    "kind": [
+      "直播包装",
+      "Livestream overlay"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "keywords": "阿曼 Oman live 直播",
+    "pages": [
+      {
+        "file": "oman-live-overlay-78867141.png",
+        "width": 2160,
+        "height": 3840
+      }
+    ],
+    "thumbnail": "oman-live-overlay-78867141-thumb.webp"
   }
 ]
