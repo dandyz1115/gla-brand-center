@@ -1,4 +1,26 @@
 'use strict';
+
+const artDialog=document.getElementById('art-preview');
+function showArtwork(event,src,title,meta,downloadUrl=src,downloadText='',filename='') {
+  if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+  event.preventDefault();event.stopPropagation();
+  const media=document.getElementById('art-media');
+  const type=src.endsWith('.mp4')?'video':src.endsWith('.pdf')?'iframe':'img';
+  const content=document.createElement(type);
+  if(type==='video')content.controls=true;
+  if(type==='iframe')content.title=title;
+  if(type==='img')content.alt=title;
+  content.src=src;media.replaceChildren(content);
+  document.getElementById('art-title').textContent=title;
+  document.getElementById('art-meta').textContent=meta;
+  const link=document.getElementById('art-download');link.href=downloadUrl;link.download=filename || downloadUrl.split('/').pop();
+  link.textContent=downloadText || (english?'Download original':'下载原图');
+  document.getElementById('art-close').textContent=english?'Close preview':'关闭预览';
+  artDialog.showModal();
+}
+document.getElementById('art-close').onclick=()=>artDialog.close();
+artDialog.addEventListener('close',()=>document.getElementById('art-media').replaceChildren());
+
 const keys = ['project','edition','platform','department','kind'];
 const fields = {edition:'event', platform:'channel', department:'department',kind:'kind'};
 const params = new URLSearchParams(location.search);
@@ -15,7 +37,7 @@ let project = matchLabel(projectNames,params.get('project') || '') || params.get
 get('query').value = params.get('q') || '';
 
 async function startLibrary() {
-  const response = await fetch('catalog.json?v=archive6');
+  const response = await fetch('catalog.json?v=archive7');
   if (!response.ok) throw Error();
   const records = await response.json();
   const choices = key => [...new Map(records.filter(row=>row[key]).map(row => [row[key][1], row[key]])).values()];
@@ -72,7 +94,10 @@ async function startLibrary() {
       const card = add('article','',results);
       card.className = 'entry';
       const thumbLink = add('a','',card);
+      const openPage = (event,page,index) => showArtwork(event,'assets/works/'+page.file,label(row.title),[label(row.project),editionLabel(row),page.width+' × '+page.height+(row.pages.length>1?' · '+(index+1)+'/'+row.pages.length:'')].join(' · '));
       thumbLink.href = 'assets/works/'+row.pages[0].file;
+      thumbLink.onclick = event=>openPage(event,row.pages[0],0);
+      thumbLink.setAttribute('aria-label',(english?'Preview ':'预览')+label(row.title));
       const img = add('img','',thumbLink);
       img.loading = 'lazy';
       img.decoding = 'async';
@@ -95,6 +120,7 @@ async function startLibrary() {
         const number = row.pages.length>1 ? ' '+(index+1)+'/'+row.pages.length : '';
         const preview = add('a',(english?'Full preview':'完整预览')+number,actions);
         preview.href = 'assets/works/'+page.file;
+        preview.onclick = event=>openPage(event,page,index);
         const download = add('a',(english?'Download':'下载')+number+' ↓',actions);
         download.href = preview.href;
         download.download = page.file.startsWith('GLA-')?page.file:'GLA-'+page.file;
