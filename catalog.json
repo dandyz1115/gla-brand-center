@@ -2390,5 +2390,41 @@
       }
     ],
     "thumbnail": "open-hour-studio-background-thumb.webp"
+  },
+  {
+    "id": "weekly-webinar-studio-background",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "GLA Weekly Webinar",
+      "GLA Weekly Webinar"
+    ],
+    "kind": [
+      "直播间背景",
+      "Livestream background"
+    ],
+    "title": [
+      "GLA Weekly Webinar · 直播间背景",
+      "GLA Weekly Webinar · livestream background"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "keywords": "直播包装 16:9 broadcast studio background weekly webinar",
+    "pages": [
+      {
+        "file": "weekly-webinar-studio-background-f36efd1b.png",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "weekly-webinar-studio-background-thumb.webp"
   }
 ]
