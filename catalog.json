@@ -1,5 +1,149 @@
 [
   {
+    "id": "tour-germany-2027-landmark-en",
+    "project": [
+      "GLA全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "德国 · 慕尼黑 2027",
+      "Germany · Munich 2027"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "德国站 · transport logistic 2027 · 地标版（英文）",
+      "Germany · transport logistic 2027 · Landmark (English)"
+    ],
+    "pages": [
+      {
+        "file": "GLA-tour-germany-2027-landmark-en-2a407d3188.jpg",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "tour-germany-2027-landmark-en-2a407d3188-thumb.webp",
+    "keywords": "德国 · 慕尼黑 2027 Germany · Munich 2027 德国站 · transport logistic 2027 · 地标版（英文） Germany · transport logistic 2027 · Landmark (English) München 2027-04-26 2027-04-29",
+    "eventDetails": [
+      "2027年4月26–29日，德国 · 慕尼黑。",
+      "26–29 April 2027, Munich, Germany."
+    ]
+  },
+  {
+    "id": "tour-germany-2027-landmark-zh",
+    "project": [
+      "GLA全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "德国 · 慕尼黑 2027",
+      "Germany · Munich 2027"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "德国站 · transport logistic 2027 · 地标版（中文）",
+      "Germany · transport logistic 2027 · Landmark (Chinese)"
+    ],
+    "pages": [
+      {
+        "file": "GLA-tour-germany-2027-landmark-zh-0e038ee469.jpg",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "tour-germany-2027-landmark-zh-0e038ee469-thumb.webp",
+    "keywords": "德国 · 慕尼黑 2027 Germany · Munich 2027 德国站 · transport logistic 2027 · 地标版（中文） Germany · transport logistic 2027 · Landmark (Chinese) München 2027-04-26 2027-04-29",
+    "eventDetails": [
+      "2027年4月26–29日，德国 · 慕尼黑。",
+      "26–29 April 2027, Munich, Germany."
+    ]
+  },
+  {
+    "id": "tour-germany-2027-crowd-en",
+    "project": [
+      "GLA全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "德国 · 慕尼黑 2027",
+      "Germany · Munich 2027"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "德国站 · transport logistic 2027 · 展会人流版（英文）",
+      "Germany · transport logistic 2027 · Exhibition crowd (English)"
+    ],
+    "pages": [
+      {
+        "file": "GLA-tour-germany-2027-crowd-en-d2e1681048.jpg",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "tour-germany-2027-crowd-en-d2e1681048-thumb.webp",
+    "keywords": "德国 · 慕尼黑 2027 Germany · Munich 2027 德国站 · transport logistic 2027 · 展会人流版（英文） Germany · transport logistic 2027 · Exhibition crowd (English) München 2027-04-26 2027-04-29",
+    "eventDetails": [
+      "2027年4月26–29日，德国 · 慕尼黑。",
+      "26–29 April 2027, Munich, Germany."
+    ]
+  },
+  {
+    "id": "tour-germany-2027-crowd-zh",
+    "project": [
+      "GLA全球行",
+      "GLA Global Tour"
+    ],
+    "edition": [
+      "德国 · 慕尼黑 2027",
+      "Germany · Munich 2027"
+    ],
+    "platform": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "德国站 · transport logistic 2027 · 展会人流版（中文）",
+      "Germany · transport logistic 2027 · Exhibition crowd (Chinese)"
+    ],
+    "pages": [
+      {
+        "file": "GLA-tour-germany-2027-crowd-zh-a83d127728.jpg",
+        "width": 2048,
+        "height": 1152
+      }
+    ],
+    "thumbnail": "tour-germany-2027-crowd-zh-a83d127728-thumb.webp",
+    "keywords": "德国 · 慕尼黑 2027 Germany · Munich 2027 德国站 · transport logistic 2027 · 展会人流版（中文） Germany · transport logistic 2027 · Exhibition crowd (Chinese) München 2027-04-26 2027-04-29",
+    "eventDetails": [
+      "2027年4月26–29日，德国 · 慕尼黑。",
+      "26–29 April 2027, Munich, Germany."
+    ]
+  },
+  {
     "id": "tour-brazil-2027-zh",
     "project": [
       "GLA全球行",
