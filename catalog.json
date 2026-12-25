@@ -1760,130 +1760,6 @@
     ]
   },
   {
-    "id": "official-about-us",
-    "project": [
-      "GLA官网",
-      "GLA Official Website"
-    ],
-    "edition": [
-      "英文站 · 2026-12-15",
-      "English site · 15 Dec 2026"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "关于GLA",
-      "About GLA"
-    ],
-    "pages": [
-      {
-        "file": "official-about-us-full.webp",
-        "width": 1440,
-        "height": 3297
-      }
-    ],
-    "source": "https://www.glafamily.com/en/about-us"
-  },
-  {
-    "id": "official-faqs",
-    "project": [
-      "GLA官网",
-      "GLA Official Website"
-    ],
-    "edition": [
-      "英文站 · 2026-12-15",
-      "English site · 15 Dec 2026"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "常见问题",
-      "Frequently asked questions"
-    ],
-    "pages": [
-      {
-        "file": "official-faqs.webp",
-        "width": 1440,
-        "height": 1999
-      }
-    ],
-    "source": "https://www.glafamily.com/en/faqs"
-  },
-  {
-    "id": "official-social-responsibility",
-    "project": [
-      "GLA官网",
-      "GLA Official Website"
-    ],
-    "edition": [
-      "英文站 · 2026-12-15",
-      "English site · 15 Dec 2026"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "社会责任",
-      "Social responsibility"
-    ],
-    "pages": [
-      {
-        "file": "official-social-responsibility-full.webp",
-        "width": 1440,
-        "height": 4997
-      }
-    ],
-    "source": "https://www.glafamily.com/en/social-responsibility"
-  },
-  {
-    "id": "official-tools-and-services",
-    "project": [
-      "GLA官网",
-      "GLA Official Website"
-    ],
-    "edition": [
-      "英文站 · 2026-12-15",
-      "English site · 15 Dec 2026"
-    ],
-    "platform": [
-      "官网",
-      "Website"
-    ],
-    "department": [
-      "待确认",
-      "Unconfirmed"
-    ],
-    "title": [
-      "工具与服务",
-      "Tools and services"
-    ],
-    "pages": [
-      {
-        "file": "official-tools-and-services-full.webp",
-        "width": 1440,
-        "height": 4191
-      }
-    ],
-    "source": "https://www.glafamily.com/en/tools-and-services"
-  },
-  {
     "id": "schedule-202612",
     "project": [
       "GLA线上会议",
@@ -2038,7 +1914,7 @@
       "GLA Online Meetings"
     ],
     "edition": [
-      "2026-12-23 · GLA年度会员成就盛典",
+      "2026-12-23 · GLA年度会员成就线上论坛",
       "2026-12-23 · GLA Annual Members Achievement"
     ],
     "platform": [
@@ -2050,8 +1926,8 @@
       "Unconfirmed"
     ],
     "title": [
-      "GLA年度会员成就盛典 · 英文",
-      "GLA Annual Members Achievement · English"
+      "GLA年度会员成就线上论坛 · 英文海报",
+      "GLA Annual Members Achievement · English poster"
     ],
     "pages": [
       {
@@ -2146,7 +2022,43 @@
       "GLA Online Meetings"
     ],
     "edition": [
-      "2026-12-23 · GLA年度会员成就盛典",
+      "2026-12-23 · GLA年度会员成就线上论坛",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "Zoom + 视频号直播",
+      "Zoom + WeChat Channels Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "GLA年度会员成就线上论坛 · 中文主海报（双直播渠道）",
+      "GLA Annual Members Achievement · Chinese poster (dual livestream channels)"
+    ],
+    "pages": [
+      {
+        "file": "GLA-20261223-final-ZH-poster-dc36d40999.png",
+        "width": 2160,
+        "height": 2160
+      }
+    ],
+    "kind": [
+      "专题海报",
+      "Session poster"
+    ],
+    "keywords": "16:30 GMT+8 线上论坛 注册会员 Registered members only 视频号直播 Zoom 双直播渠道",
+    "thumbnail": "GLA-20261223-final-ZH-poster-dc36d40999-thumb.webp"
+  },
+  {
+    "id": "meeting-20261223-main-visual",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就线上论坛",
       "2026-12-23 · GLA Annual Members Achievement"
     ],
     "platform": [
@@ -2158,22 +2070,202 @@
       "Unconfirmed"
     ],
     "title": [
-      "GLA年度会员成就盛典 · 中文",
-      "GLA Annual Members Achievement · Chinese"
-    ],
-    "pages": [
-      {
-        "file": "GLA-20261223-ZH-5a7e791a.jpg",
-        "width": 2048,
-        "height": 2048
-      }
+      "年度会员成就线上论坛 · 16:9会议主视觉",
+      "Annual Members Achievement · 16:9 main visual"
     ],
     "kind": [
-      "专题海报",
-      "Session poster"
+      "会议主视觉",
+      "Meeting key visual"
     ],
-    "keywords": "16:30 GMT+8 注册会员 Registered members only",
-    "thumbnail": "meeting-20261223-zh-5a7e791a-thumb.webp"
+    "keywords": "2026-12-23 年度会员成就线上论坛 Annual Members Achievement 直播 会议 视频号 Zoom 微信",
+    "pages": [
+      {
+        "file": "GLA-20261223-final-main-visual-60c9c2ad7a.png",
+        "width": 2560,
+        "height": 1440
+      }
+    ],
+    "thumbnail": "GLA-20261223-final-main-visual-60c9c2ad7a-thumb.webp"
+  },
+  {
+    "id": "meeting-20261223-meeting-bg",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就线上论坛",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "Zoom直播",
+      "Zoom Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "年度会员成就线上论坛 · 16:9会议背景",
+      "Annual Members Achievement · 16:9 meeting background"
+    ],
+    "kind": [
+      "直播间背景",
+      "Livestream background"
+    ],
+    "keywords": "2026-12-23 年度会员成就线上论坛 Annual Members Achievement 直播 会议 视频号 Zoom 微信",
+    "pages": [
+      {
+        "file": "GLA-20261223-final-meeting-background-6421261e1a.png",
+        "width": 2560,
+        "height": 1440
+      }
+    ],
+    "thumbnail": "GLA-20261223-final-meeting-background-6421261e1a-thumb.webp"
+  },
+  {
+    "id": "meeting-20261223-livestream-cover",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就线上论坛",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "视频号直播",
+      "WeChat Channels Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "年度会员成就线上论坛 · 中文直播封面",
+      "Annual Members Achievement · Chinese livestream cover"
+    ],
+    "kind": [
+      "直播封面",
+      "Livestream cover"
+    ],
+    "keywords": "2026-12-23 年度会员成就线上论坛 Annual Members Achievement 直播 会议 视频号 Zoom 微信",
+    "pages": [
+      {
+        "file": "GLA-20261223-final-livestream-cover-0e96f40339.png",
+        "width": 2160,
+        "height": 2880
+      }
+    ],
+    "thumbnail": "GLA-20261223-final-livestream-cover-0e96f40339-thumb.webp"
+  },
+  {
+    "id": "meeting-20261223-wechat-cover",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就线上论坛",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "微信公众号",
+      "WeChat Official Account"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "年度会员成就线上论坛 · 公众号横版封面",
+      "Annual Members Achievement · WeChat article cover"
+    ],
+    "kind": [
+      "公众号封面",
+      "WeChat article cover"
+    ],
+    "keywords": "2026-12-23 年度会员成就线上论坛 Annual Members Achievement 直播 会议 视频号 Zoom 微信",
+    "pages": [
+      {
+        "file": "GLA-20261223-final-wechat-cover-e036fa969b.jpg",
+        "width": 2160,
+        "height": 920
+      }
+    ],
+    "thumbnail": "GLA-20261223-final-wechat-cover-e036fa969b-thumb.webp"
+  },
+  {
+    "id": "meeting-20261223-live-overlay",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就线上论坛",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "视频号直播",
+      "WeChat Channels Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "年度会员成就线上论坛 · 竖屏直播包装",
+      "Annual Members Achievement · portrait livestream overlay"
+    ],
+    "kind": [
+      "直播包装",
+      "Livestream overlay"
+    ],
+    "keywords": "2026-12-23 年度会员成就线上论坛 Annual Members Achievement 直播 会议 视频号 Zoom 微信",
+    "pages": [
+      {
+        "file": "GLA-20261223-final-portrait-overlay-0169ab826e.png",
+        "width": 2160,
+        "height": 3840
+      }
+    ],
+    "thumbnail": "GLA-20261223-final-portrait-overlay-0169ab826e-thumb.webp"
+  },
+  {
+    "id": "meeting-20261223-live-overlay-narrow",
+    "project": [
+      "GLA线上会议",
+      "GLA Online Meetings"
+    ],
+    "edition": [
+      "2026-12-23 · GLA年度会员成就线上论坛",
+      "2026-12-23 · GLA Annual Members Achievement"
+    ],
+    "platform": [
+      "视频号直播",
+      "WeChat Channels Live"
+    ],
+    "department": [
+      "待确认",
+      "Unconfirmed"
+    ],
+    "title": [
+      "年度会员成就线上论坛 · 16:9窄窗竖屏直播包装（标题安全区）",
+      "Annual Members Achievement · narrow-window portrait overlay (title safe area)"
+    ],
+    "kind": [
+      "直播包装",
+      "Livestream overlay"
+    ],
+    "keywords": "2026-12-23 年度会员成就线上论坛 Annual Members Achievement 直播 会议 视频号 Zoom 微信",
+    "pages": [
+      {
+        "file": "GLA-20261223-final-narrow-overlay-d7ca42c752.png",
+        "width": 2160,
+        "height": 3840
+      }
+    ],
+    "thumbnail": "GLA-20261223-final-narrow-overlay-d7ca42c752-thumb.webp"
   },
   {
     "id": "meeting-20261229-zh",

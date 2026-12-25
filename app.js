@@ -119,7 +119,7 @@ el('export').onclick=async()=>{
 };
 
 async function showArtwork() {
-  const response = await fetch('catalog.json?v=archive29');
+  const response = await fetch('catalog.json?v=archive32');
   if (!response.ok) throw new Error('Catalog unavailable');
   const works = await response.json();
   const index = english ? 1 : 0;
@@ -135,7 +135,7 @@ async function showArtwork() {
     caption.textContent = work.edition[index] + ' · ' + work.title[index];
     anchor.append(image,caption);
   }
-  for (const id of ['conference-2','official-about-us','meeting-20261216-zh']) {
+  for (const id of ['conference-2','tour-germany-2027-landmark-zh','meeting-20261216-zh']) {
     const anchor = document.createElement('a');
     linkWork(anchor,works.find(row=>row.id===id),true);
     el('featured').append(anchor);
